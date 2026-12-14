@@ -1,0 +1,44 @@
+/* Hand-written additions to pv.css (generated). Styles for what the CMS adds:
+   ordinary editor blocks wrapped in .pv-prose, the default hero, and the
+   public-site resets the design relied on (browser default list/heading margins). */
+.tpl-pv { background: #fff; padding: clamp(16px, 3vw, 32px) 0; }
+.tpl-pv .pv-hero-default { padding-top: 8px; }
+.tpl-pv .pv-prose { color: #2a3f7a; font-size: 14.5px; line-height: 1.7; }
+.tpl-pv .pv-prose h2 { font-size: clamp(19px, 2.4vw, 26px); font-weight: 800; color: #012269; line-height: 1.25; margin: 0 0 12px; }
+.tpl-pv .pv-prose h3 { font-size: 17px; font-weight: 700; color: #012269; margin: 18px 0 8px; }
+.tpl-pv .pv-prose h4 { font-size: 15px; font-weight: 700; color: #012269; margin: 14px 0 6px; }
+.tpl-pv .pv-prose p { margin: 0 0 12px; }
+.tpl-pv .pv-prose ul, .tpl-pv .pv-prose ol { margin: 0 0 14px; padding-left: 1.4em; }
+.tpl-pv .pv-prose ul { list-style: disc; }
+.tpl-pv .pv-prose ol { list-style: decimal; }
+.tpl-pv .pv-prose li { margin: 4px 0; }
+.tpl-pv .pv-prose a { color: #E40229; text-decoration: underline; }
+.tpl-pv .pv-prose img { max-width: 100%; height: auto; border-radius: 12px; }
+.tpl-pv .pv-prose table { width: 100%; border-collapse: collapse; margin: 0 0 14px; font-size: 14px; }
+.tpl-pv .pv-prose th, .tpl-pv .pv-prose td { border: 1px solid rgba(1, 34, 105, 0.1); padding: 8px 10px; text-align: left; }
+.tpl-pv .pv-prose blockquote { border-left: 4px solid #E40229; margin: 0 0 14px; padding: 4px 0 4px 14px; color: #012269; }
+.tpl-pv .pv-faq-a p:last-child { margin-bottom: 0; }
+
+/* ── Performance & accessibility (shared by both designs) ─────────────────── */
+/* Inter is the site's own variable font (root layout, --font-sans): never loaded twice. */
+.tpl-pv, .tpl-story { --tpl-font-inter: var(--font-sans, "Inter"); }
+/* Inline SVG icons that replace the Font Awesome icon font. */
+.tpl-pv .tpl-icon, .tpl-story .tpl-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0; }
+/* width/height attributes reserve space (no layout shift); CSS keeps the aspect ratio. */
+.tpl-pv img, .tpl-story img { max-width: 100%; height: auto; }
+/* Sections below the first screen are rendered when they scroll near the viewport. */
+.tpl-pv .pv-wrap > .pv-section ~ .pv-section { content-visibility: auto; contain-intrinsic-size: auto 640px; }
+.tpl-story section.block ~ section.block { content-visibility: auto; contain-intrinsic-size: auto 640px; }
+/* FAQ questions are real headings (outline, screen readers, answer engines). */
+.tpl-pv h3.pv-faq-q-text { margin: 0; }
+/* Visible freshness / authorship line. */
+.tpl-meta { font-size: 13px; color: #5b6478; margin: 0 0 18px; }
+.tpl-meta time { font-weight: 600; color: inherit; }
+/* Visible keyboard focus everywhere in the templates. */
+.tpl-pv a:focus-visible, .tpl-story a:focus-visible, .tpl-story summary:focus-visible { outline: 2px solid #E40229; outline-offset: 2px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .tpl-pv *, .tpl-story * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* ── Imported WordPress pages ("exact" mode: each page carries its own scoped CSS) ── */
+.tpl-exact { --tpl-font-inter: var(--font-sans, "Inter"); }
+.tpl-exact .tpl-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0; }
+.tpl-exact img { max-width: 100%; height: auto; }

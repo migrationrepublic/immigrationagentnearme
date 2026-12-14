@@ -1,0 +1,13 @@
+# Raw WordPress exports: full site data (never commit).
+*.sql
+*.xml
+rank-math-settings-*.json
+reference/db-source*.json
+reference/wxr-source.json
+
+# Backups of CMS values taken by the import scripts (site data, local only).
+backups/
+
+# Live-head snapshots: contain the WordPress login e-mail (author schema). Local only.
+pages-baseline.json
+blog-baseline.json

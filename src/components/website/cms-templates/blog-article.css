@@ -1,0 +1,120 @@
+/*
+ * Blog posts and the blog list: plain, clean article styles (like a default
+ * WordPress post), no decorative boxes. Scoped to .blog-article / .blog-list.
+ */
+.blog-article,
+.blog-list {
+  --blog-text: #3a3a3a;
+  --blog-heading: #012269;
+  --blog-link: #0170b9;
+  --blog-muted: #6b7280;
+  --blog-line: #e5e7eb;
+  color: var(--blog-text);
+}
+
+/* ── Post ────────────────────────────────────────────────────────────── */
+.blog-article {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.blog-article h1 {
+  color: var(--blog-heading);
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 12px;
+}
+.blog-article .blog-meta {
+  color: var(--blog-muted);
+  font-size: 14px;
+  margin: 0 0 28px;
+}
+.blog-article .blog-featured {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 36px;
+}
+
+.blog-content > :first-child { margin-top: 0; }
+.blog-content p { margin: 0 0 1.4em; }
+.blog-content h2,
+.blog-content h3,
+.blog-content h4,
+.blog-content h5,
+.blog-content h6 {
+  color: var(--blog-heading);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1.8em 0 0.6em;
+}
+.blog-content h2 { font-size: 1.6rem; }
+.blog-content h3 { font-size: 1.3rem; }
+.blog-content h4 { font-size: 1.1rem; }
+.blog-content ul,
+.blog-content ol { margin: 0 0 1.4em; padding-left: 1.5em; }
+.blog-content ul { list-style: disc; }
+.blog-content ol { list-style: decimal; }
+.blog-content li { margin: 0 0 0.4em; }
+.blog-content li > ul,
+.blog-content li > ol { margin: 0.4em 0 0; }
+.blog-content a { color: var(--blog-link); text-decoration: none; }
+.blog-content a:hover { text-decoration: underline; }
+.blog-content strong,
+.blog-content b { font-weight: 600; color: #1f2937; }
+.blog-content blockquote {
+  margin: 0 0 1.4em;
+  padding: 0.2em 0 0.2em 1.2em;
+  border-left: 3px solid var(--blog-line);
+  font-style: italic;
+}
+.blog-content img { max-width: 100%; height: auto; }
+.blog-content figure { margin: 0 0 1.4em; }
+.blog-content figcaption { color: var(--blog-muted); font-size: 14px; text-align: center; margin-top: 6px; }
+.blog-content hr { border: 0; border-top: 1px solid var(--blog-line); margin: 2em 0; }
+.blog-content table { width: 100%; border-collapse: collapse; margin: 0 0 1.4em; font-size: 15px; display: block; overflow-x: auto; }
+.blog-content th,
+.blog-content td { border: 1px solid var(--blog-line); padding: 8px 12px; text-align: left; vertical-align: top; }
+.blog-content th { font-weight: 600; background: #f9fafb; }
+.blog-content iframe { max-width: 100%; }
+
+/* ── List ────────────────────────────────────────────────────────────── */
+.blog-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px 72px;
+}
+.blog-list h1 {
+  color: var(--blog-heading);
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 36px;
+}
+.blog-list .blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px 32px;
+}
+.blog-list .blog-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 14px;
+}
+.blog-list .blog-item h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 6px;
+}
+.blog-list .blog-item h2 a { color: var(--blog-heading); }
+.blog-list .blog-item h2 a:hover { color: var(--blog-link); }
+.blog-list .blog-meta { color: var(--blog-muted); font-size: 14px; margin: 0 0 8px; }
+.blog-list .blog-item p { font-size: 15px; line-height: 1.65; margin: 0 0 8px; }
+.blog-list .blog-more { color: var(--blog-link); font-size: 15px; }
+.blog-list .blog-more:hover { text-decoration: underline; }

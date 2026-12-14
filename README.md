@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Migration Republic Platform
 
-## Getting Started
+One Next.js application containing the public website (migrationrepublic.com.au), the CMS (`/seo-admin`), the CRM (`/admin`), the immigration tools and the AI assistant. It is backed by Supabase and deployed on Vercel.
 
-First, run the development server:
+**Start here:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). It covers the folder structure, module boundaries, the SEO and rendering strategy for 2,000+ pages, the data model and security.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Commands
+
+| Command | What it does |
+|---|---|
+| `pnpm dev` | Local development server |
+| `pnpm build` | Production build (on Windows, run from the `C:\` path with an uppercase drive letter) |
+| `pnpm test` | Unit, integration and security tests (Vitest, no real services touched) |
+| `pnpm lint` | ESLint, including the architecture boundary rules |
+
+## Layout at a glance
+
+```
+src/app/         routing only — (website), admin, sign, api
+src/components/  UI only — website, tools, chatbot, shared, ui
+src/modules/     business logic — crm, cms, seo, immigration-tools, notifications, settings, …
+src/lib/         infrastructure — supabase clients, auth, errors, audit
+src/config/      validated environment variables, links
+supabase/        migrations (timestamped) and legacy SQL
+tests/           security and integration tests
+docs/            architecture and decisions
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project documents
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [PROJECT_AUDIT.md](PROJECT_AUDIT.md), [EXISTING_FEATURES.md](EXISTING_FEATURES.md), [DATABASE_AUDIT.md](DATABASE_AUDIT.md), [SEO_MIGRATION_PLAN.md](SEO_MIGRATION_PLAN.md), [DEVELOPMENT_ROADMAP.md](DEVELOPMENT_ROADMAP.md): the Phase 0 audit. Its file paths refer to the layout before the `src/` restructure; see ARCHITECTURE.md §11 for the old → new mapping.

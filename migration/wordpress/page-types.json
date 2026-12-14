@@ -1,0 +1,2900 @@
+[
+ {
+  "path": "/parents-visitor-visa-no-income/",
+  "title": "Parents Visitor Visa With No Income? Who Can Fund the Trip",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/visa-for-conference-in-australia/",
+  "title": "Visa for a Conference in Australia: ETA, eVisitor or 600?",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/australia-visitor-visa-with-no-travel-history/",
+  "title": "Visitor Visa With No Travel History? Australia Guide",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/standard-482-vs-dama-pathway-2/",
+  "title": "482 vs DAMA: Which Employer Visa Pathway Fits Your Role?",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/visitor-visa-refused-reapply/",
+  "title": "Visitor Visa Refused? What to Change Before You Reapply",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/mistakes-that-risk-a-482-nomination/",
+  "title": "Mistakes That Risk a 482 Nomination",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/visitor-visa-sc-600-vs-subclass-400/",
+  "title": "Visitor Visa (SC 600) vs Subclass 400",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/registered-nurse-surgical-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Surgical) Skills Assessment | ANZSCO 254424",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-perioperative-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Perioperative) Skills Assessment | ANZSCO 254423",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-paediatrics-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Paediatrics) Skills Assessment | ANZSCO 254425",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-mental-health-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Mental Health) Skills Assessment | ANZSCO 254422",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-medical-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Medical) Skills Assessment | ANZSCO 254418",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-medical-practice-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Medical Practice) Skills Assessment | ANZSCO 254421",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-disability-and-rehabilitation-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Disability and Rehabilitation) Skills Assessment | ANZSCO 254417",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-developmental-disability-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Developmental Disability) Skills Assessment | ANZSCO 254416",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-critical-care-and-emergency-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Critical Care and Emergency) Skills Assessment | ANZSCO 254415",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-community-health-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Community Health) Skills Assessment | ANZSCO 254414",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/immigration-tools-and-calculators/",
+  "title": "Immigration Tools And  Calculators",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (heading, text-editor, icon, button)"
+ },
+ {
+  "path": "/registered-nurse-child-and-family-health-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Child and Family Health) Skills Assessment | ANZSCO 254413",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/registered-nurse-aged-care-skills-assessment-482-186-visa/",
+  "title": "Registered Nurse (Aged Care) Skills Assessment | ANZSCO 254412",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/radiation-oncologist-skills-assessment-482-186-visa/",
+  "title": "Radiation Oncologist Skills Assessment | ANZSCO 253918",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/pathologist-skills-assessment-482-186-visa/",
+  "title": "Pathologist Skills Assessment | ANZSCO 253915",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/nurse-researcher-skills-assessment-482-186-visa/",
+  "title": "Nurse Researcher Skills Assessment | ANZSCO 254212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/nurse-practitioner-skills-assessment-482-186-visa/",
+  "title": "Nurse Practitioner Skills Assessment | ANZSCO 254411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/nurse-educator-skills-assessment-482-186-visa/",
+  "title": "Nurse Educator Skills Assessment | ANZSCO 254211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/midwife-skills-assessment-482-186-visa/",
+  "title": "Midwife Skills Assessment | ANZSCO 254111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/medical-practitioner-nec-skills-assessment-482-186-visa/",
+  "title": "Medical Practitioner nec Skills Assessment | ANZSCO 253999",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/diagnostic-and-interventional-radiologist-skills-assessment-482-186-visa/",
+  "title": "Diagnostic and Interventional Radiologist Skills Assessment | ANZSCO 253917",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/vascular-surgeon-skills-assessment-482-186-visa/",
+  "title": "Vascular Surgeon Skills Assessment | ANZSCO 253521",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/urologist-skills-assessment-482-186-visa/",
+  "title": "Urologist Skills Assessment | ANZSCO 253518",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/plastic-and-reconstructive-surgeon-skills-assessment-482-186-visa/",
+  "title": "Plastic and Reconstructive Surgeon Skills Assessment | ANZSCO 253517",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/paediatric-surgeon-skills-assessment-482-186-visa/",
+  "title": "Paediatric Surgeon Skills Assessment | ANZSCO 253516",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/otorhinolaryngologist-skills-assessment-482-186-visa/",
+  "title": "Otorhinolaryngologist Skills Assessment | ANZSCO 253515",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/orthopaedic-surgeon-skills-assessment-482-186-visa/",
+  "title": "Orthopaedic Surgeon Skills Assessment | ANZSCO 253514",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ophthalmologist-skills-assessment-482-186-visa/",
+  "title": "Ophthalmologist Skills Assessment | ANZSCO 253914",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/obstetrician-and-gynaecologist-skills-assessment-482-186-visa/",
+  "title": "Obstetrician and Gynaecologist Skills Assessment | ANZSCO 253913",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/emergency-medicine-specialist-skills-assessment-482-186-visa/",
+  "title": "Emergency Medicine Specialist Skills Assessment | ANZSCO 253912",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/dermatologist-skills-assessment-482-186-visa/",
+  "title": "Dermatologist Skills Assessment | ANZSCO 253911",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/work-and-holiday-subclass-462-visa-granted-australia-visa-success-story/",
+  "title": "Work and Holiday Subclass 462 Visa Granted! | Australia Visa Success Story",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/surgeon-general-skills-assessment-anzsco-253511/",
+  "title": "Surgeon (General) Skills Assessment | ANZSCO 253511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/thoracic-medicine-specialist-skills-assessment-482-186-visa/",
+  "title": "Thoracic Medicine Specialist Skills Assessment | ANZSCO 253324",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/specialist-physicians-nec-skills-assessment-482-186-visa/",
+  "title": "Specialist Physicians nec Skills Assessment | ANZSCO 253399",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/rheumatologist-skills-assessment-482-186-visa/",
+  "title": "Rheumatologist Skills Assessment | ANZSCO 253323",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/renal-medicine-specialist-skills-assessment-482-186-visa/",
+  "title": "Renal Medicine Specialist Skills Assessment | ANZSCO 253322",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/psychiatrist-skills-assessment-482-186-visa/",
+  "title": "Psychiatrist Skills Assessment | ANZSCO 253411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/paediatrician-skills-assessment-482-186-visa/",
+  "title": "Paediatrician Skills Assessment | ANZSCO 253321",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/neurosurgeon-skills-assessment-482-186-visa/",
+  "title": "Neurosurgeon Skills Assessment | ANZSCO 253513",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/neurologist-skills-assessment-482-186-visa/",
+  "title": "Neurologist Skills Assessment | ANZSCO 253318",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/cardiothoracic-surgeon-skills-assessment-482-186-visa/",
+  "title": "Cardiothoracic Surgeon Skills Assessment | ANZSCO 253512",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/general-practitioner-skills-assessment-482-186-visa/",
+  "title": "General Practitioner Skills Assessment | ANZSCO 253111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/resident-medical-officer-skills-assessment-482-186-visa/",
+  "title": "Resident Medical Officer Skills Assessment | ANZSCO 253112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/medical-oncologist-skills-assessment-482-186-visa/",
+  "title": "Medical Oncologist Skills Assessment | ANZSCO 253314",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/gastroenterologist-skills-assessment-482-186-visa/",
+  "title": "Gastroenterologist Skills Assessment | ANZSCO 253316",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/endocrinologist-skills-assessment-482-186-visa/",
+  "title": "Endocrinologist Skills Assessment | ANZSCO 253315",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/intensive-care-specialist-skills-assessment-482-186-visa/",
+  "title": "Intensive Care Specialist Skills Assessment | ANZSCO 253317",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/anaesthetist-skills-assessment-482-186-visa/",
+  "title": "Anaesthetist Skills Assessment | ANZSCO 253211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/clinical-haematologist-skills-assessment-482-186-visa/",
+  "title": "Clinical Haematologist Skills Assessment | ANZSCO 253313",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/specialist-physician-general-medicine-skills-assessment-482-186-visa/",
+  "title": "Specialist Physician (General Medicine) Skills Assessment | ANZSCO 253311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/cardiologist-skills-assessment-482-186-visa/",
+  "title": "Cardiologist Skills Assessment | ANZSCO 253312",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/temporary-work-subclass-400-visa-granted-short-stay-specialist-success-story-migration-republic/",
+  "title": "Temporary Work Subclass 400 Visa Granted! | Short Stay Specialist Success Story | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/what-happens-when-a-sponsored-employee-resigns-visa-solution/",
+  "title": "What Happens When a Sponsored Employee Resigns? Visa Solution",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/482-visa-to-permanent-residency-subclass-186-ens-visa-solution/",
+  "title": "482 Visa to Permanent Residency (Subclass 186 ENS) Visa Solutions",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/can-sponsoring-a-skilled-worker-solve-your-hiring-cycle-visa-solution/",
+  "title": "Can Sponsoring a Skilled Worker Solve Your Hiring Cycle? Visa Solutions",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/employer-sponsorship-compliance-recordkeeping-visa-solution/",
+  "title": "Employer Sponsorship Compliance & Recordkeeping Visa Solution",
+  "group": "story",
+  "cmsType": "visa_solution",
+  "why": "visa solution (story design)"
+ },
+ {
+  "path": "/speech-pathologist-skills-assessment-482-186-visa/",
+  "title": "Speech Pathologist Skills Assessment | ANZSCO 252712",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/podiatrist-skills-assessment-482-186-visa/",
+  "title": "Podiatrist Skills Assessment | ANZSCO 252611",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/physiotherapist-skills-assessment-482-186-visa/",
+  "title": "Physiotherapist Skills Assessment | ANZSCO 252511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/occupational-therapist-skills-assessment-482-186-visa/",
+  "title": "Occupational Therapist Skills Assessment | ANZSCO 252411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/health-diagnostic-and-promotion-professionals-nec-skills-assessment-482-186-visa/",
+  "title": "Health Diagnostic and Promotion Professionals nec Skills Assessment | ANZSCO 251999",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/dentist-skills-assessment-482-186-visa/",
+  "title": "Dentist Skills Assessment | ANZSCO 252312",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/dental-specialist-skills-assessment-482-186-visa/",
+  "title": "Dental Specialist Skills Assessment | ANZSCO 252311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/complementary-health-therapists-nec-skills-assessment-482-186-visa/",
+  "title": "Complementary Health Therapists nec Skills Assessment | ANZSCO 252299",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/traditional-chinese-medicine-practitioner-skills-assessment-482-186-visa/",
+  "title": "Traditional Chinese Medicine Practitioner Skills Assessment | ANZSCO 252214",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/university-lecturer-skills-assessment-482-186-visa/",
+  "title": "University Lecturer Skills Assessment | ANZSCO 242111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/teacher-of-the-sight-impaired-skills-assessment-482-186-visa/",
+  "title": "Teacher of the Sight Impaired Skills Assessment | ANZSCO 241513",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/teacher-of-the-hearing-impaired-skills-assessment-482-186-visa/",
+  "title": "Teacher of the Hearing Impaired Skills Assessment | ANZSCO 241512",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/special-education-teachers-nec-skills-assessment-482-186-visa/",
+  "title": "Special Education Teachers nec Skills Assessment | ANZSCO 241599",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/sonographer-skills-assessment-482-186-visa/",
+  "title": "Sonographer Skills Assessment | ANZSCO 251214",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/retail-pharmacist-skills-assessment-482-186-visa/",
+  "title": "Retail Pharmacist Skills Assessment | ANZSCO 251513",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/private-tutors-and-teachers-nec-skills-assessment-482-186-visa/",
+  "title": "Private Tutors and Teachers nec Skills Assessment | ANZSCO 249299",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/orthotist-or-prosthetist-skills-assessment-482-186-visa/",
+  "title": "Orthotist or Prosthetist Skills Assessment | ANZSCO 251912",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/orthoptist-skills-assessment-482-186-visa/",
+  "title": "Orthoptist Skills Assessment | ANZSCO 251412",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/optometrist-skills-assessment-482-186-visa/",
+  "title": "Optometrist Skills Assessment | ANZSCO 251411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/occupational-health-and-safety-adviser-skills-assessment-482-186-visa/",
+  "title": "Occupational Health and Safety Adviser Skills Assessment | ANZSCO 251312",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/nuclear-medicine-technologist-skills-assessment-482-186-visa/",
+  "title": "Nuclear Medicine Technologist Skills Assessment | ANZSCO 251213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/music-teacher-private-tuition-skills-assessment-482-186-visa/",
+  "title": "Music Teacher (Private Tuition) Skills Assessment | ANZSCO 249214",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/medical-radiation-therapist-skills-assessment-482-186-visa/",
+  "title": "Medical Radiation Therapist Skills Assessment | ANZSCO 251212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/medical-diagnostic-radiographer-skills-assessment-482-186-visa/",
+  "title": "Medical Diagnostic Radiographer Skills Assessment | ANZSCO 251211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/vocational-education-teacher-polytechnic-teacher-skill-assessment-482-186-visa/",
+  "title": "Vocational Education Teacher / Polytechnic Teacher Skill Assessment | ANZSCO 242211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/industrial-pharmacist-skill-assessment-482-186-visa/",
+  "title": "Industrial Pharmacist Skill Assessment | ANZSCO 251512",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/hospital-pharmacist-skill-assessment-482-186-visa/",
+  "title": "Hospital Pharmacist Skill Assessment | ANZSCO 251511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/education-reviewer-skill-assessment-482-186-visa/",
+  "title": "Education Reviewer Skill Assessment | ANZSCO 249112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/dietitian-skills-assessment-482-186-visa/",
+  "title": "Dietitian Skill Assessment | ANZSCO 251111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/special-needs-teacher-skill-assessment-482-186-visa/",
+  "title": "Special Needs Teacher Skill Assessment | ANZSCO 241511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/secondary-school-teacher-skill-assessment-482-186-visa/",
+  "title": "Secondary School Teacher Skill Assessment | ANZSCO 241411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/primary-school-teacher-skill-assessment-482-186-visa/",
+  "title": "Primary School Teacher Skill Assessment | ANZSCO 241213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/physicist-skill-assessment-482-186-visa/",
+  "title": "Physicist Skill Assessment | ANZSCO 234914",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/natural-physical-science-professionals-nec-skill-assessment-482-186-visa/",
+  "title": "Natural Physical Science Professionals nec Skill Assessment | ANZSCO 234999",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/middle-school-teacher-skill-assessment-482-186-visa/",
+  "title": "Middle School Teacher Skill Assessment | ANZSCO 241311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/meteorologist-skills-assessment-482-186-visa/",
+  "title": "Meteorologist Skills Assessment | ANZSCO 234913",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/metallurgist-skills-assessment-483-186-visa/",
+  "title": "Metallurgist Skills Assessment | ANZSCO 234912",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/early-childhood-pre-primary-school-teacher-skills-assessment-482-186-visa/",
+  "title": "Early Childhood Pre-primary School Teacher Skills Assessment | ANZSCO 241111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/conservator-skills-assessment-482-186-visa/",
+  "title": "Conservator Skills Assessment | ANZSCO 234911",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/zoologist-skills-assessment-482-186-visa/",
+  "title": "Zoologist Skills Assessment | ANZSCO 234518",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/veterinarian-skills-assessment-482-186-visa/",
+  "title": "Veterinarian Skills Assessment | ANZSCO 234711",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/respiratory-scientist-skills-assessment-482-186-visa/",
+  "title": "Respiratory Scientist Skills Assessment | ANZSCO 234612",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/marine-biologist-skills-assessment-482-186-visa/",
+  "title": "Marine Biologist Skills Assessment | ANZSCO 234516",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/life-scientists-nec-skills-assessment-482-186-visa/",
+  "title": "Life Scientists nec Skills Assessment | ANZSCO 234599",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/life-scientist-general-skills-assessment-482-186-visa/",
+  "title": "Life Scientist (General) Skills Assessment | ANZSCO 234511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/hydrogeologist-skills-assessment-482-186-visa/",
+  "title": "Hydrogeologist Skills Assessment | ANZSCO 234413",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/geophysicist-skills-assessment-482-186-visa/",
+  "title": "Geophysicist Skills Assessment | ANZSCO 234412",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/entomologist-skills-assessment-482-186-visa/",
+  "title": "Entomologist Skills Assessment | ANZSCO 234521",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/botanist-skills-assessment-482-186-visa/",
+  "title": "Botanist Skills Assessment | ANZSCO 234515",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/biochemist-skills-assessment-482-186-visa/",
+  "title": "Biochemist Skills Assessment | ANZSCO 234513",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/petroleum-engineer-skills-assessment-482-186-visa/",
+  "title": "Petroleum Engineer Skills Assessment | ANZSCO 233612",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/naval-architect-marine-designer-skills-assessment-482-186-visa/",
+  "title": "Naval Architect / Marine Designer Skills Assessment | ANZSCO 233916",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/mining-engineer-excluding-petroleum-skills-assessment-482-186-visa/",
+  "title": "Mining Engineer (excluding Petroleum) Skills Assessment | ANZSCO 233611",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/geologist-skills-assessment-482-186-visa/",
+  "title": "Geologist Skills Assessment | ANZSCO 234411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/food-technologist-skills-assessment-482-186-visa/",
+  "title": "Food Technologist Skills Assessment | ANZSCO 234212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/environmental-scientists-nec-skills-assessment-482-186-visa/",
+  "title": "Environmental Scientists nec Skills Assessment | ANZSCO 234399",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/environmental-engineer-skills-assessment-482-186-visa/",
+  "title": "Environmental Engineer Skills Assessment | ANZSCO 233915",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/environmental-consultant-skills-assessment-482-186-visa/",
+  "title": "Environmental Consultant Skills Assessment | ANZSCO 234312",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/engineering-technologist-skills-assessment-482-186-visa/",
+  "title": "Engineering Technologist Skills Assessment | ANZSCO 233914",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/wine-maker-skills-assessment-482-186-visa/",
+  "title": "Wine Maker Skills Assessment | ANZSCO 234213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/engineering-professionals-nec-skills-assessment-anzsco-233999/",
+  "title": "Engineering Professionals nec Skills Assessment | ANZSCO 233999",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/chemist-skills-assessment-482-186-visa/",
+  "title": "Chemist Skills Assessment | ANZSCO 234211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/biomedical-engineer-skills-assessment-482-186-visa/",
+  "title": "Biomedical Engineer Skills Assessment | ANZSCO 233913",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/aquaculture-or-fisheries-scientist-skills-assessment-482-186-visa/",
+  "title": "Aquaculture or Fisheries Scientist Skills Assessment | ANZSCO 234116",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/agronomist-skills-assessment-482-186-visa/",
+  "title": "Agronomist Skills Assessment | ANZSCO 234115",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/agricultural-research-scientist-skills-assessment-482-186-visa/",
+  "title": "Agricultural Research Scientist Skills Assessment | ANZSCO 234114",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/agricultural-engineer-skills-assessment-482-186-visa/",
+  "title": "Agricultural Engineer Skills Assessment | ANZSCO 233912",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/agricultural-consultant-skills-assessment-482-186-visa/",
+  "title": "Agricultural Consultant Skills Assessment | ANZSCO 234111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/aeronautical-engineer-skills-assessment-482-186-visa/",
+  "title": "Aeronautical Engineer Skills Assessment | ANZSCO 233911",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/what-salary-must-you-pay-a-sponsored-employee-in-2026-case-study-migration-republic/",
+  "title": "What Salary Must You Pay a Sponsored Employee in 2026 Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/five-labour-market-testing-lmt-mistakes-case-study-migration-republic/",
+  "title": "Five Labour Market Testing (LMT) Mistakes Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/sponsor-an-employee-on-a-student-or-graduate-visa-case-study-migration-republic/",
+  "title": "Sponsor an Employee on a Student or Graduate Visa Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/visa-is-expiring-case-study-migration-republic/",
+  "title": "Visa Is Expiring Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/sponsor-an-overseas-worker-case-study-migration-republic/",
+  "title": "Sponsor an Overseas Worker Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/subclass-186-direct-entry-pr-sponsorship-case-study-migration-republic/",
+  "title": "Subclass 186 Direct Entry PR Sponsorship Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/vetassess-fee-revision-case-study-migrationrepublic/",
+  "title": "VETASSESS Fee Revision Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/482-visa-vs-186-visa-case-study-migration-republic/",
+  "title": "482 Visa vs 186 Visa Case Study | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/industrial-engineer-skills-assessment-482-186-visa/",
+  "title": "Industrial Engineer Skills Assessment | ANZSCO 233511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/electronics-engineer-skills-assessment-482-186-visa/",
+  "title": "Electronics Engineer Skills Assessment | ANZSCO 233411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/electrical-engineer-skills-assessment-482-186-visa/",
+  "title": "Electrical Engineer Skills Assessment | ANZSCO 233311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/417-visa-6-month-work-limitation-waived-working-holiday-success-story-migration-republic/",
+  "title": "417 Visa 6-Month Work Limitation Waived! | Working Holiday Success Story | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/partner-visa-approved-subclass-820-success-story-migration-republic/",
+  "title": "Partner Visa Approved! | Subclass 820 Success Story | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/jewellery-designer-skills-assessment-482-186-visa/",
+  "title": "Jewellery Designer Skills Assessment | ANZSCO 232313",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/materials-engineer-skills-assessment-482-186-visa/",
+  "title": "Materials Engineer Skills Assessment | ANZSCO 233112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/mechanical-engineer-skills-assessment-482-186-visa/",
+  "title": "Mechanical Engineer Skills Assessment | ANZSCO 233512",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/multimedia-designer-skills-assessment-482-186-visa/",
+  "title": "Multimedia Designer Skills Assessment | ANZSCO 232413",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/other-spatial-scientist-skills-assessment-482-186-visa/",
+  "title": "Other Spatial Scientist Skills Assessment-482-186-visa",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/production-or-plant-engineer-skills-assessment-482-186-visa/",
+  "title": "Production or Plant Engineer Skills Assessment | ANZSCO 233513",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/quantity-surveyor-skills-assessment-482-186-visa/",
+  "title": "Quantity Surveyor Skills Assessment | ANZSCO 233213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/structural-engineer-skills-assessment-482-186-visa/",
+  "title": "Structural Engineer Skills Assessment | ANZSCO 233214",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/transport-engineer-skills-assessment-482-186-visa/",
+  "title": "Transport Engineer Skills Assessment-482-186-visa",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/urban-and-regional-planner-skills-assessment-482-186-visa/",
+  "title": "Urban and Regional Planner Skills Assessment | ANZSCO 232611",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/web-designer-skills-assessment-482-186-visa/",
+  "title": "Web Designer Skills Assessment | ANZSCO 232414",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/technical-sales-representatives-nec-skills-assessment-482-186-visa/",
+  "title": "Technical Sales Representatives nec Skills Assessment | ANZSCO 225499",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/surveyor-skills-assessment-482-186-visa/",
+  "title": "Surveyor Skills Assessment | ANZSCO 232212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ships-engineer-skills-assessment-482-186-visa/",
+  "title": "Ship’s Engineer Skills Assessment | ANZSCO 231212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/sales-representative-skills-assessment-482-186-visa/",
+  "title": "Sales Representative (Medical and Pharmaceutical Products) Skills Assessment | ANZSCO 225412",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/interior-designer-skills-assessment-482-186-visa/",
+  "title": "Interior Designer Skills Assessment | ANZSCO 232511",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/illustrator-skills-assessment-482-186-visa/",
+  "title": "Illustrator Skills Assessment | ANZSCO 232412",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/geotechnical-engineer-skills-assessment-482-186-visa/",
+  "title": "Geotechnical Engineer Skills Assessment | ANZSCO 233212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/civil-engineer-skills-assessment-482-186-visa/",
+  "title": "Civil Engineer Skills Assessment | ANZSCO 233211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/chemical-engineer-skills-assessment-482-186-visa/",
+  "title": "Chemical Engineer Skills Assessment | ANZSCO 233111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/cartographer-skills-assessment-482-186-visa/",
+  "title": "Cartographer Skills Assessment | ANZSCO 232213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/migration-agent-adelaide/",
+  "title": "Migration Agent Adelaide | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-brisbane/",
+  "title": "Migration Agent Brisbane | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-canberra/",
+  "title": "Migration Agent Canberra | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-gold-coast/",
+  "title": "Migration Agent Gold Coast | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-melbourne-2026/",
+  "title": "Migration Agent Melbourne | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-perth-2026/",
+  "title": "Migration Agent Perth | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/migration-agent-sydney-2026/",
+  "title": "Migration Agent Sydney | Employer Sponsored Visa Guide | Migration Republic",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "city page"
+ },
+ {
+  "path": "/employer-sponsored-visas-australia/",
+  "title": "Employer Sponsored Visas Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/landscape-architect-skills-assessment-482-186-visa/",
+  "title": "Landscape Architect Skills Assessment | ANZSCO 232112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/helicopter-pilot-skills-assessment-482-186-visa/",
+  "title": "Helicopter Pilot Skills Assessment | ANZSCO 231114",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/flying-instructor-skills-assessment-482-186-visa/",
+  "title": "Flying Instructor Skills Assessment | ANZSCO 231113",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/architect-skills-assessment-482-186-visa/",
+  "title": "Architect Skills Assessment | ANZSCO 232111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/air-transport-professionals-nec-skills-assessment-482-186-visa/",
+  "title": "Air Transport Professionals nec Skills Assessment | ANZSCO 231199",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/aeroplane-pilot-skills-assessment-482-186-visa/",
+  "title": "Aeroplane Pilot Skills Assessment | ANZSCO 231111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/valuer-skills-assessment-482-186-visa/",
+  "title": "Valuer Skills Assessment | ANZSCO 224512",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/supply-chain-analyst-skills-assessment-482-186-visa/",
+  "title": "Supply Chain Analyst Skills Assessment | ANZSCO 224714",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/statistician-skills-assessment-482-186-visa/",
+  "title": "Statistician Skills Assessment | ANZSCO 224116",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/sales-representative-industrial-products-skills-assessment-482-186-visa/",
+  "title": "Sales Representative (Industrial Products) Skills Assessment | ANZSCO 225411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/public-relations-professional-skills-assessment-482-186-visa/",
+  "title": "Public Relations Professional Skills Assessment | ANZSCO 225311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/patents-examiner-skills-assessment-482-186-visa/",
+  "title": "Patents Examiner Skills Assessment | ANZSCO 224914",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/organisation-and-methods-analyst-skills-assessment-482-186-visa/",
+  "title": "Organisation and Methods Analyst Skills Assessment | ANZSCO 224712",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/workplace-relations-adviser-skills-assessment-482-186-visa/",
+  "title": "Workplace Relations Adviser Skills Assessment | ANZSCO 223113 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/taxation-accountant-skills-assessment-482-186-visa/",
+  "title": "Taxation Accountant Skills Assessment | ANZSCO 221113 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/recruitment-consultant-skills-assessment-482-186-visa/",
+  "title": "Recruitment Consultant Skills Assessment | ANZSCO 223112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/mathematician-skills-assessment-482-186-visa/",
+  "title": "Mathematician Skills Assessment | ANZSCO 224112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/marketing-specialist-skills-assessment-482-186-visa/",
+  "title": "Marketing Specialist Skills Assessment | ANZSCO 225113 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/management-consultant-skills-assessment-482-186-visa/",
+  "title": "Management Consultant Skills Assessment | ANZSCO 224713 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/land-economist-skills-assessment-482-186-visa/",
+  "title": "Land Economist Skills Assessment | ANZSCO 224511 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/internal-auditor-skills-assessment-482-186-visa/",
+  "title": "Internal Auditor Skills Assessment Australia | ANZSCO 221214 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/insurance-broker-skills-assessment-482-186-visa/",
+  "title": "Insurance Broker Skills Assessment | ANZSCO 222113 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/information-organisation-professionals-nec-skills-assessment-482-186-visa/",
+  "title": "Information & Organisation Professionals nec Skills Assessment | ANZSCO 224999 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ict-sales-representative-skills-assessment-482-186-visa/",
+  "title": "ICT Sales Representative Skills Assessment | ANZSCO 225213 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ict-business-development-manager-skills-assessment-482-186-visa/",
+  "title": "ICT Business Development Manager Skills Assessment | ANZSCO 225212 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ict-account-manager-skills-assessment-482-186-visa/",
+  "title": "ICT Account Manager Skills Assessment | ANZSCO 225211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/human-resource-adviser-skills-assessment-482-186-visa/",
+  "title": "Human Resource Adviser Skills Assessment | ANZSCO 223111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/goat-farmer-skills-assessment-482-186-visa/",
+  "title": "Goat Farmer Skills Assessment | ANZSCO 121315 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/financial-investment-adviser-skills-assessment-482-186-visa/",
+  "title": "Financial Investment Adviser Skills Assessment  | ANZSCO 222311 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/finance-broker-skills-assessment-australia-482-186-visa/",
+  "title": "Finance Broker Skills Assessment Australia | ANZSCO 222112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/external-auditor-skills-assessment-australia-482-186-visa/",
+  "title": "External Auditor Skills Assessment Australia | ANZSCO 221213 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/data-scientist-skills-assessment-australia-482-186-visa/",
+  "title": "Data Scientist Skills Assessment Australia | ANZSCO 224115 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/data-analyst-skills-assessment-australia-482-186-visa/",
+  "title": "Data Analyst Skills Assessment Australia | ANZSCO 224114 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/dairy-cattle-farmer-skills-assessment-australia-482-186-visa/",
+  "title": "Dairy Cattle Farmer Skills Assessment Australia | ANZSCO 121313 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/content-creator-skills-assessment-australia-482-186-visa/",
+  "title": "Content Creator Skills Assessment Australia | ANZSCO 225114 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/company-secretary-skills-assessment-australia-482-186-visa/",
+  "title": "Company Secretary Skills Assessment Australia | ANZSCO 221211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/aquaculture-farmer-skills-assessment-australia-482-186-visa/",
+  "title": "Aquaculture Farmer Skills Assessment Australia | ANZSCO 121111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/apiarist-skills-assessment-australia-482-186-visa/",
+  "title": "Apiarist Skills Assessment Australia | ANZSCO 121311 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/advertising-specialist-skills-assessment-australia-482-186/",
+  "title": "Advertising Specialist Skills Assessment Australia | ANZSCO 225111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/actuary-skills-assessment-australia-482-186-visa/",
+  "title": "Actuary Skills Assessment Australia | ANZSCO 224111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/software-developer-visa-sponsorship-case-study-migration-republic/",
+  "title": "Software Developer Visa Sponsorship Case Study Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/engineering-visa-sponsorship-case-study-migration-republic/",
+  "title": "Engineering Visa Sponsorship Case Study Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/standard-business-sponsorship-approved-valid-until-2031/",
+  "title": "Standard Business Sponsorship Approved Valid Until 2031 | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/stage-manager-skills-assessment-australia-482-186-visa/",
+  "title": "Stage Manager Skills Assessment Australia | ANZSCO 212316 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/technical-director-skills-assessment-australia-482-186-visa/",
+  "title": "Technical Director (Television or Radio) Skills Assessment Australia | ANZSCO 212317 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/technical-writer-skills-assessment-australia-482-186-visa/",
+  "title": "Technical Writer Skills Assessment Australia | ANZSCO 212415 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/television-journalist-skills-assessment-australia-482-186-visa/",
+  "title": "Television Journalist Skills Assessment Australia | ANZSCO 212416 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/video-producer-skills-assessment-australia-482-186-visa/",
+  "title": "Video Producer Skills Assessment Australia | ANZSCO 212318 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/radio-journalist-skills-assessment-australia-482-186-visa/",
+  "title": "Radio Journalist Skills Assessment Australia | ANZSCO 212414 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/print-journalist-skills-assessment-australia-482-186-visa/",
+  "title": "Print Journalist Skills Assessment Australia | ANZSCO 212413 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/management-accountant-skills-assessment-australia-482-186-visa/",
+  "title": "Management Accountant Skills Assessment Australia | ANZSCO 221112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/journalists-and-other-writers-nec-skills-assessment-australia-482-186-visa/",
+  "title": "Journalists and Other Writers (nec) Skills Assessment Australia | ANZSCO 212499 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/accountant-general-skills-assessment-australia-482-186-visa/",
+  "title": "Accountant (General) Skills Assessment Australia | ANZSCO 221111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/travel-agency-manager-skills-assessment-australia-482-186-visa/",
+  "title": "Travel Agency Manager Skills Assessment Australia | ANZSCO 142116 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/theatre-manager-cinema-or-theatre-manager-skills-assessment-australia-482-186-visa/",
+  "title": "Theatre Manager (Cinema or Theatre Manager) Skills Assessment Australia | ANZSCO 149912 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/retail-manager-general-skills-assessment-australia-482-186-visa/",
+  "title": "Retail Manager (General) Skills Assessment Australia | ANZSCO 142111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/program-director-television-or-radio-skills-assessment-australia-482-186-visa/",
+  "title": "Program Director (Television or Radio) Skills Assessment Australia | ANZSCO 212315 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/music-director-skills-assessment-australia-482-186-visa/",
+  "title": "Music Director Skills Assessment Australia | ANZSCO 211212 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/hospitality-retail-and-service-managers-nec-skills-assessment-australia-482-186/",
+  "title": "Hospitality, Retail and Service Managers (nec) Skills Assessment Australia | ANZSCO 149999 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/fleet-manager-skills-assessment-australia-482-186/",
+  "title": "Fleet Manager Skills Assessment Australia | ANZSCO 149411 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/equipment-hire-manager-skills-assessment-australia-482-186/",
+  "title": "Equipment Hire Manager Skills Assessment Australia | ANZSCO 149915 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/cattery-operator-boarding-kennel-or-cattery-operator-skills-assessment-australia-482-186/",
+  "title": "Cattery Operator Skills Assessment Australia | ANZSCO 149911 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/artistic-director-skills-assessment-australia-482-186/",
+  "title": "Artistic Director Skills Assessment Australia | ANZSCO 212111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/regulatory-affairs-manager-skills-assessment-australia-482-186/",
+  "title": "Regulatory Affairs Manager Skills Assessment Australia | ANZSCO 139917 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/supply-and-distribution-manager-skills-assessment-australia-482-186/",
+  "title": "Supply and Distribution Manager Skills Assessment Australia | ANZSCO 133611 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/school-principal-skills-assessment-australia-482-186/",
+  "title": "School Principal Skills Assessment Australia-482-186",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/quality-assurance-manager-skills-assessment-australia-482-186/",
+  "title": "Quality Assurance Manager Skills Assessment Australia | ANZSCO 139914 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/production-manager-manufacturing-skills-assessment-australia-482-186/",
+  "title": "Production Manager (Manufacturing) Skills Assessment Australia | ANZSCO 133512 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/procurement-manager-skills-assessment-australia-482-186/",
+  "title": "Procurement Manager Skills Assessment Australia | ANZSCO 133612 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/primary-health-organisation-manager-skills-assessment-australia-482-186/",
+  "title": "Primary Health Organisation Manager Skills Assessment Australia | ANZSCO 134213 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/nursing-clinical-director-skills-assessment-australia-482-186/",
+  "title": "Nursing Clinical Director Skills Assessment Australia-482-186",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/licensed-club-manager-skills-assessment-australia-482-186/",
+  "title": "Licensed Club Manager Skills Assessment Australia | ANZSCO 141411 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/laboratory-manager-skills-assessment-australia-482-186/",
+  "title": "Laboratory Manager Skills Assessment Australia | ANZSCO 139913 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ict-project-manager-skills-assessment-australia-482-186/",
+  "title": "ICT Project Manager Skills Assessment Australia | ANZSCO 135112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ict-managers-nec-skills-assessment-australia-482-186/",
+  "title": "ICT Managers (nec) Skills Assessment Australia | ANZSCO 135199 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/hotel-or-motel-manager-skills-assessment-australia-482-186/",
+  "title": "Hotel or Motel Manager Skills Assessment Australia | ANZSCO 141311 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/environmental-manager-skills-assessment-australia-482-186/",
+  "title": "Environmental Manager Skills Assessment Australia | ANZSCO 139912 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/arts-administrator-or-manager-skills-assessment-australia-482-186/",
+  "title": "Arts Administrator or Manager Skills Assessment Australia-482-186",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/accommodation-and-hospitality-managers-nec-skills-assessment-australia-482-186/",
+  "title": "Accommodation and Hospitality Managers (nec) Skills Assessment Australia | ANZSCO 141999 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/sales-and-marketing-manager-skills-assessment-australia/",
+  "title": "Sales and Marketing Manager Skills Assessment Australia | ANZSCO 131112 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/research-and-development-manager-skills-assessment-australia/",
+  "title": "Research and Development Manager Skills Assessment Australia | ANZSCO 132511 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/production-manager-forestry-skills-assessment-australia/",
+  "title": "Production Manager (Forestry) Skills Assessment Australia | ANZSCO 133511 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/poultry-farmer-skills-assessment-australia/",
+  "title": "Poultry Farmer Skills Assessment Australia | ANZSCO 121321 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/policy-and-planning-manager-skills-assessment-australia/",
+  "title": "Policy and Planning Manager Skills Assessment Australia | ANZSCO 132411 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/medical-superintendent-skills-assessment-australia/",
+  "title": "Medical Superintendent Skills Assessment Australia | ANZSCO 134211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/human-resource-manager-skills-assessment-australia/",
+  "title": "Human Resource Manager Skills Assessment Australia | ANZSCO 132311 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/flower-grower-skills-assessment-australia/",
+  "title": "Flower Grower Skills Assessment Australia | ANZSCO 121611 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/finance-manager-skills-assessment-australia/",
+  "title": "Finance Manager Skills Assessment Australia | ANZSCO 132211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/faculty-head-skills-assessment-australia/",
+  "title": "Faculty Head Skills Assessment Australia | ANZSCO 134411 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/engineering-manager-skills-assessment-australia/",
+  "title": "Engineering Manager Skills Assessment Australia | ANZSCO 133211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/education-manager-skills-assessment-australia/",
+  "title": "Education Manager (nec) Skills Assessment Australia | ANZSCO 134499 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/corporate-services-manager-skills-assessment-australia/",
+  "title": "Corporate Services Manager Skills Assessment Australia | ANZSCO 132111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/chief-information-officer-skills-assessment-australia/",
+  "title": "Chief Information Officer Skills Assessment Australia | ANZSCO 135111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/advertising-manager-skills-assessment-australia/",
+  "title": "Advertising Manager Skills Assessment Australia | ANZSCO 131113",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/homepage/",
+  "title": "Homepage",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "homepage (HTML widget)"
+ },
+ {
+  "path": "/corporate-general-manager-skills-assessment-australia-anzsco-111211-guide/",
+  "title": "Corporate General Manager Skills Assessment Australia | ANZSCO 111211 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/chief-executive-or-managing-director-482-186-visa/",
+  "title": "Chief Executive or Managing Director Skills Assessment Australia | ANZSCO 111111 Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/automotive-electrician-skills-assessment-australia-anzsco-321111-tra-guide-updated-june-2026/",
+  "title": "Automotive Electrician Skills Assessment Australia | ANZSCO 321111 TRA Guide (Updated June 2026)",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/carpenter-skills-assessment-australia-anzsco-331212-tra-guide-2026/",
+  "title": "Carpenter Skills Assessment Australia | ANZSCO 331212 TRA Guide 2026",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/carpenter-and-joiner-skills-assessment-australia-anzsco-331211-tra/",
+  "title": "Carpenter and Joiner Skills Assessment Australia | ANZSCO 331211 TRA",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/stonemason-skills-assessment-australia-anzsco-331112-tra/",
+  "title": "Stonemason Skills Assessment Australia | ANZSCO 331112 TRA",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/bricklayer-skills-assessment-australia/",
+  "title": "Bricklayer Skills Assessment Australia | ANZSCO 331111 TRA",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/architectural-draftsperson-skills-assessment-australia/",
+  "title": "Architectural Draftsperson Skills Assessment Australia | ANZSCO 312111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/automotive-electrician-skills-assessment-australia/",
+  "title": "Automotive Electrician Skills Assessment Australia",
+  "group": "rest",
+  "cmsType": "occupation",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/pastrycook-skills-assessment-australia/",
+  "title": "Pastrycook Skills Assessment Australia | ANZSCO 351112 TRA Guide (Updated June 2026)",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/baker-skills-assessment-australia/",
+  "title": "Baker Skills Assessment Australia | ANZSCO 351111 TRA Guide (Updated June 2026)",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/cook-skills-assessment-australia-anzsco-351411-tra-guide/",
+  "title": "Cook Skills Assessment Australia | ANZSCO 351411 TRA Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/chef-skills-assessment-australia/",
+  "title": "Chef Skills Assessment Australia | ANZSCO 351311 TRA Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/fleet-manager-anzsco-149411-australia-skilled-migration-guide-2026/",
+  "title": "Fleet Manager ANZSCO 149411 | Australia Skilled Migration Guide 2026",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/vehicle-painter-anzsco-324311-australia-skilled-migration-guide-2026/",
+  "title": "Vehicle Painter ANZSCO 324311 – Australia Skilled Migration Guide 2026",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/ismails-story-student-visa-subclass-500/",
+  "title": "Ismail’s Story | How An Urgent Student Visa Grant Removed The Uncertainty | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/muhammads-story-temporary-graduate-visa-subclass-485/",
+  "title": "Muhammad’s Story | From Year 10 Certificate to Temporary Graduate Visa Success | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/alis-story-student-visa-subclass-500/",
+  "title": "Ali’s Story | He Didn’t Just Want a Visa. He Wanted a Future | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/akhtars-story-visitor-visa-subclass-600/",
+  "title": "Akhtar’s Story | A Father Who Just Wanted to See Where His Children Built Their Lives | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/tasneems-story-visitor-visa-subclass-600/",
+  "title": "Tasneem’s Story | She Just Wanted to Hold Her Grandchildren | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/iqbals-story-visitor-visa-subclass-600/",
+  "title": "Iqbal’s Story | All He Wanted Was to See Australia With His Own Eyes | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/https-migrationrepublic-com-au-ahmeds-story-subclass-485-temporary-graduate-visa/",
+  "title": "Ahmed’s Story | He Didn’t Come to Australia to Study. He Came to Stay. | Migration Republic",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/the-approval-that-kept-his-automotive-business-moving-forward-migration-republic-success-story/",
+  "title": "The Approval That Kept His Automotive Business Moving Forward | Migration Republic Success Story",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/standard-business-sponsorship-success-story/",
+  "title": "Standard Business Sponsorship Success Story",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/vehicle-trimmer-australia-skilled-migration-guide-anzsco-324212/",
+  "title": "Vehicle Trimmer Australia Skilled Migration Guide | ANZSCO 324212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/vehicle-body-builder-australia-skilled-migration-guide-anzsco-324211/",
+  "title": "Vehicle Body Builder Australia Skilled Migration Guide | ANZSCO 324211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/panelbeater-australia-skilled-migration-guide-anzsco-324111/",
+  "title": "Panelbeater Australia Skilled Migration Guide | ANZSCO 324111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/small-engine-mechanic-australia-skilled-migration-guide-anzsco-321214/",
+  "title": "Small Engine Mechanic Australia Skilled Migration Guide | ANZSCO 321214",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/motorcycle-mechanic-australia-skilled-migration-guide-anzsco-321213/",
+  "title": "Motorcycle Mechanic Australia Skilled Migration Guide | ANZSCO 321213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/contract-administrator-skills-assessment-australia-anzsco-511111/",
+  "title": "Contract Administrator Skills Assessment Australia | ANZSCO 511111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/airconditioning-and-refrigeration-mechanic-skills-assessment-australia/",
+  "title": "Airconditioning and Refrigeration Mechanic Skills Assessment Australia – ANZSCO 342111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/walters-story-from-14-years-of-uncertainty-to-self-sponsorship-success/",
+  "title": "Walter’s Story: From 14 Years of Uncertainty to Self-Sponsorship Success",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/electrician-skills-assessment-australia/",
+  "title": "Electrician Skills Assessment Australia – ANZSCO 341112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/electrician-general-skills-assessment-australia-anzsco-341111/",
+  "title": "Electrician (General) Skills Assessment Australia | ANZSCO 341111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/fire-protection-plumber-skills-assessment-australia-anzsco-334117/",
+  "title": "Fire Protection Plumber Skills Assessment Australia | ANZSCO 334117",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/roof-plumber-skills-assessment-australia/",
+  "title": "Roof Plumber Skills Assessment Australia – ANZSCO 334115",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/gasfitter-skills-assessment-australia-anzsco-334114-complete-guide/",
+  "title": "Gasfitter Skills Assessment Australia – ANZSCO 334114 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/drainer-skills-assessment-australia-anzsco-334113-complete-guide/",
+  "title": "Drainer Skills Assessment Australia – ANZSCO 334113 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/glazier-anzsco-333111/",
+  "title": "GLAZIER | ANZSCO 333111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/painter-anzsco-332211/",
+  "title": "PAINTER | ANZSCO 332211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/floor-finisher-anzsco-332111/",
+  "title": "FLOOR FINISHER | ANZSCO 332111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/joiner-anzsco-331213/",
+  "title": "JOINER | ANZSCO 331213",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/airconditioning-mechanical-services/",
+  "title": "AIRCONDITIONING & MECHANICAL SERVICES PLUMBER | ANZSCO 334112",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/plumber-general-anzsco-334116/",
+  "title": "PLUMBER (GENERAL) | ANZSCO 334116",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/wall-and-floor-tiler-anzsco-333411/",
+  "title": "WALL AND FLOOR TILER | ANZSCO 333411",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/roof-tiler-anzsco-333311/",
+  "title": "ROOF TILER | ANZSCO 333311",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/renderer-solid-plaster-anzsco-333212/",
+  "title": "RENDERER (SOLID PLASTER) | ANZSCO 333212",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/plasterer-wall-and-ceiling-anzsco-333211/",
+  "title": "PLASTERER (WALL AND CEILING) | ANZSCO 333211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/skilled-occupation-list-australia/",
+  "title": "Skilled Occupation List Australia: What Applicants and Employers Need to Know",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/regional-occupation-list-rol/",
+  "title": "Regional Occupation List (ROL)",
+  "group": "rest",
+  "cmsType": "occupation",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/short-term-skilled-occupation-list-stsol/",
+  "title": "Short-term Skilled Occupation List (STSOL)",
+  "group": "rest",
+  "cmsType": "occupation",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/medium-and-long-term-strategic-skills-list-mltssl/",
+  "title": "Medium and Long-term Strategic Skills List (MLTSSL)",
+  "group": "rest",
+  "cmsType": "occupation",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/core-skills-occupation-list-csol/",
+  "title": "Core Skills Occupation List (CSOL)",
+  "group": "rest",
+  "cmsType": "occupation",
+  "why": "Elementor widgets (html, heading, icon-list)"
+ },
+ {
+  "path": "/visa-solutions/",
+  "title": "Visa Solutions",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (html, icon-list, text-editor, heading, button)"
+ },
+ {
+  "path": "/walter-success-story/",
+  "title": "Walter Success Story",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/rubys-482-visa-refusal-story/",
+  "title": "Ruby’s 482 Visa Refusal Story",
+  "group": "story",
+  "cmsType": "success_story",
+  "why": "client story"
+ },
+ {
+  "path": "/project-builder-skills-assessment-australia-anzsco-133112-complete-guide/",
+  "title": "Project Builder Skills Assessment Australia ANZSCO 133112 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/civil-engineering-technician-migration-australia-anzsco-312212-complete-guide/",
+  "title": "Civil Engineering Technician Migration Australia ANZSCO 312212 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/civil-engineering-draftsperson-skills-assessment-australia-anzsco-312211-complete-guide/",
+  "title": "Civil Engineering Draftsperson Skills Assessment Australia ANZSCO 312211 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/construction-estimator-australia-pr-guide-anzsco-312114-complete-guide/",
+  "title": "Construction Estimator Australia PR Guide ANZSCO 312114 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/building-inspector-skills-assessment-australia-anzsco-312113-complete-guide/",
+  "title": "Building Inspector Skills Assessment Australia ANZSCO 312113 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/construction-project-manager-skills-assessment-australia/",
+  "title": "Construction Project Manager Skills Assessment Australia | ANZSCO 133111",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/civil-engineer-australia-pr-and-skills-assessment-guide-anzsco-233211/",
+  "title": "Civil Engineer Australia PR and Skills Assessment Guide – ANZSCO 233211",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/successstories/",
+  "title": "Migration Success Stories | Migration Republic",
+  "group": "rest",
+  "cmsType": "success_story",
+  "why": "Elementor widgets (heading, html, social-icons, shortcode, icon-list, text-editor, form)"
+ },
+ {
+  "path": "/structural-engineer-migration-australia-anzsco-233214-complete-guide/",
+  "title": "Structural Engineer Migration Australia ANZSCO 233214 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/quantity-surveyor-skills-assessment-australia-anzsco-233213-complete-guide/",
+  "title": "Quantity Surveyor Skills Assessment Australia ANZSCO 233213 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/geotechnical-engineer-australia-visa-pathway-anzsco-233212-complete-guide/",
+  "title": "Geotechnical Engineer Australia Visa Pathway ANZSCO 233212 Complete Guide",
+  "group": "occupation",
+  "cmsType": "occupation",
+  "why": "ANZSCO / skills assessment"
+ },
+ {
+  "path": "/condition-8503/",
+  "title": "Condition 8503",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/pic-4020-public-interest-criterion-4020-australia/",
+  "title": "PIC 4020 Public Interest Criterion 4020 Australia",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/public-interest-criterion-4020-pic-4020-false-information-and-re-entry-bans-in-australia/",
+  "title": "Public Interest Criterion 4020 (PIC 4020) False Information and Re-Entry Bans in Australia",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/re-entry-ban-and-exclusion-period/",
+  "title": "Re-Entry Ban and Exclusion Period",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/notice-of-intention-to-consider-cancellation/",
+  "title": "Notice of Intention to Consider Cancellation",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/schedule-3-criteria/",
+  "title": "Schedule 3 Criteria",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/visa-cancellations-australia/",
+  "title": "Visa Cancellations Australia",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/federal-circuit-court/",
+  "title": "Federal Circuit Court",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/section-48/",
+  "title": "Section 48",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/aat-fees/",
+  "title": "ART Fees",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/visa-refusal-appeal-australia/",
+  "title": "Visa Refusal Appeal Australia",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/aat-review/",
+  "title": "AAT Review",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/appeal-review/",
+  "title": "Appeal & Review",
+  "group": "appeal",
+  "cmsType": "appeal_review",
+  "why": "appeal / review topic"
+ },
+ {
+  "path": "/subclass-143-visa-contributory-parent-permanent-visa-australia/",
+  "title": "Subclass 143 Visa – Contributory Parent (Permanent) Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/parent-visa-subclass-103-australia/",
+  "title": "Parent Visa Subclass 103 – Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-864-visa/",
+  "title": "Subclass 864 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-884-visa/",
+  "title": "Subclass 884 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-a-subclass-010-australia/",
+  "title": "Bridging Visa A – Subclass 010 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-173-visa/",
+  "title": "Subclass 173 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-b-subclass-020-australia/",
+  "title": "Bridging Visa B – Subclass 020 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-c-subclass-030-australia/",
+  "title": "Bridging Visa C – Subclass 030 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-d-subclass-040-and-041-australia/",
+  "title": "Bridging Visa D – Subclass 040 and 041 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-804-visa-aged-parent-visa-australia/",
+  "title": "Subclass 804 Visa – Aged Parent Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-f-subclass-060-australia/",
+  "title": "Bridging Visa F – Subclass 060 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-771/",
+  "title": "Visa Subclass 771",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-602/",
+  "title": "Visa Subclass 602",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-462/",
+  "title": "Visa Subclass 462",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-417/",
+  "title": "Visa Subclass 417",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-400-visa/",
+  "title": "Subclass 400 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-485-visa/",
+  "title": "Subclass 485 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-600-visa/",
+  "title": "Subclass 600 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-888-visa-2/",
+  "title": "Subclass 888 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-407-visa/",
+  "title": "Subclass 407 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-408-visa/",
+  "title": "Subclass 408 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-651-visa-evisitor-visa-australia/",
+  "title": "Subclass 651 Visa – eVisitor Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/bridging-visa-e-subclass-050-australia/",
+  "title": "Bridging Visa E – Subclass 050 Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-888-visa/",
+  "title": "Subclass 888 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-590-visa/",
+  "title": "Subclass 590 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-188-visa/",
+  "title": "Subclass 188 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-500-visa/",
+  "title": "Subclass 500 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-489-visa/",
+  "title": "Subclass 489 Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-858-australia/",
+  "title": "Visa Subclass 858 – Global Talent Visa / National Innovation Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-887-skilled-regional-visa-australia/",
+  "title": "Visa Subclass 887 – Skilled Regional Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-790-australia/",
+  "title": "Visa Subclass 790 – Safe Haven Enterprise Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-491-australia/",
+  "title": "Visa Subclass 491 – Skilled Work Regional (Provisional) Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-187-australia/",
+  "title": "Visa Subclass 187 – Regional Sponsored Migration Scheme Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-191-australia/",
+  "title": "Visa Subclass 191 – Permanent Residence (Skilled Regional) Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-157-australia/",
+  "title": "Visa Subclass 157 – Resident Return Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-155-australia/",
+  "title": "Visa Subclass 155 – Resident Return Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-785-australia/",
+  "title": "Visa Subclass 785 – Temporary Protection Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-851-australia/",
+  "title": "Visa Subclass 851 – Resolution of Status Visa Australia | Migration Republic",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-866-australia/",
+  "title": "Visa Subclass 866 – Protection Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-204-visa-australia/",
+  "title": "Subclass 204 Visa – Woman at Risk Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-203-visa-australia/",
+  "title": "Subclass 203 Visa – Emergency Rescue Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-202-australia/",
+  "title": "Visa Subclass 202 – Global Special Humanitarian Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-201-australia/",
+  "title": "Visa Subclass 201 – In-Country Special Humanitarian Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/visa-subclass-200-refugee-visa-australia/",
+  "title": "Visa Subclass 200 – Refugee Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-309-100-visa-australia/",
+  "title": "Subclass 309/100 Visa – Partner Visa (Offshore) Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-300-visa-australia/",
+  "title": "Subclass 300 Visa – Prospective Marriage Visa Australia",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-820-801-visa-australia/",
+  "title": "Subclass 820/801 Visa – Partner Visa (Apply in Australia)",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-870-visa/",
+  "title": "Subclass 870 Visa – Sponsored Parent (Temporary) Visa Australia",
+  "group": "rest",
+  "cmsType": "visa_subclass",
+  "why": "Elementor widgets (heading, icon-list, text-editor, button, html, spacer, timeline-widget-addon, nested-accordion)"
+ },
+ {
+  "path": "/subclass-403-visa-australia/",
+  "title": "Subclass 403 Visa – Temporary Work (International Relations) Visa Australia",
+  "group": "rest",
+  "cmsType": "visa_subclass",
+  "why": "Elementor widgets (heading, icon-list, text-editor, button, spacer, timeline-widget-addon, nested-accordion)"
+ },
+ {
+  "path": "/subclass-190-visa/",
+  "title": "Subclass 190 Visa – Skilled Nominated Visa Australia",
+  "group": "rest",
+  "cmsType": "visa_subclass",
+  "why": "Elementor widgets (heading, icon-list, text-editor, button, spacer, timeline-widget-addon, nested-accordion)"
+ },
+ {
+  "path": "/subclass-189-visa/",
+  "title": "Subclass 189 Visa – Skilled Independent Visa Australia",
+  "group": "rest",
+  "cmsType": "visa_subclass",
+  "why": "Elementor widgets (heading, icon-list, text-editor, button, spacer, timeline-widget-addon, nested-accordion)"
+ },
+ {
+  "path": "/book-a-consultation/",
+  "title": "Book A Consultation",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (heading, icon-list, text-editor, button, stripe-button, social-icons, shortcode)"
+ },
+ {
+  "path": "/subclass-494-visa-australia/",
+  "title": "Subclass 494 Visa – Employer Nominated Regional Visa",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-186-visa-australia/",
+  "title": "Subclass 186 Visa 2026: Employer-Sponsored PR, MARA Experts",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/subclass-482-visa-australia/",
+  "title": "Subclass 482 Visa: Skills in Demand 2026 Best Guide & Experts",
+  "group": "subclass",
+  "cmsType": "visa_subclass",
+  "why": "visa subclass"
+ },
+ {
+  "path": "/about/",
+  "title": "About",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (heading, text-editor, icon-list, button, stripe-button, form)"
+ },
+ {
+  "path": "/financial-consultancy/",
+  "title": "Financial Consultancy",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/visa-assistance/",
+  "title": "Visa Assistance",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/student-visa/",
+  "title": "Student Visa",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "blank page (title only)"
+ },
+ {
+  "path": "/terms-conditions/",
+  "title": "Terms & Conditions",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (theme-archive-title, text-editor)"
+ },
+ {
+  "path": "/privacy-policy/",
+  "title": "Privacy Policy",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (theme-archive-title, text-editor)"
+ },
+ {
+  "path": "/blog/",
+  "title": "Blog",
+  "group": "excluded",
+  "cmsType": null,
+  "why": "WordPress posts index: the CMS blog list replaces it"
+ },
+ {
+  "path": "/contact/",
+  "title": "Contact",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (heading, text-editor, icon-box, social-icons, form)"
+ },
+ {
+  "path": "/",
+  "title": "Yes We Provide Migration And Visa Solutions",
+  "group": "rest",
+  "cmsType": "visa_solution",
+  "why": "Elementor widgets (heading, text-editor, button, form, html, icon-list, nested-accordion, loop-carousel.post, spacer, post-info, theme-post-title, theme-post-excerpt, shortcode)"
+ }
+]

@@ -1,0 +1,151 @@
+{
+  "runId": "wp-pages-rest-2026-12-07T10-30-54-251Z",
+  "imported": [
+    "9cf4ebb8-0a79-4388-9789-fb207f874d8e"
+  ],
+  "skipped": [
+    {
+      "wpId": 9381,
+      "slug": "immigration-tools-and-calculators",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7449,
+      "slug": "migration-agent-adelaide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7443,
+      "slug": "migration-agent-brisbane",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7426,
+      "slug": "migration-agent-canberra",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7420,
+      "slug": "migration-agent-gold-coast",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7414,
+      "slug": "migration-agent-melbourne-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7380,
+      "slug": "migration-agent-perth-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7374,
+      "slug": "migration-agent-sydney-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5878,
+      "slug": "homepage",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5497,
+      "slug": "automotive-electrician-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4772,
+      "slug": "regional-occupation-list-rol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4770,
+      "slug": "short-term-skilled-occupation-list-stsol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4768,
+      "slug": "medium-and-long-term-strategic-skills-list-mltssl",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4766,
+      "slug": "core-skills-occupation-list-csol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4761,
+      "slug": "visa-solutions",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4564,
+      "slug": "successstories",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3625,
+      "slug": "subclass-870-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3483,
+      "slug": "subclass-190-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3389,
+      "slug": "subclass-189-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3281,
+      "slug": "book-a-consultation",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2501,
+      "slug": "about",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2473,
+      "slug": "financial-consultancy",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2471,
+      "slug": "visa-assistance",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2469,
+      "slug": "student-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2429,
+      "slug": "terms-conditions",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2427,
+      "slug": "privacy-policy",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2319,
+      "slug": "contact",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 10,
+      "slug": "migration-and-visa-solutions-registered-migration-agents",
+      "reason": "already imported"
+    }
+  ],
+  "failed": [],
+  "media": 0,
+  "notImported": []
+}

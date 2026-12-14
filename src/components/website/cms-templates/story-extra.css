@@ -1,0 +1,23 @@
+/* Hand-written additions to story.css (generated). Styles for what the CMS adds:
+   the generated FAQ (details/summary), ordinary editor blocks in .prose-block,
+   and the contact bar the template renders on every page. */
+.tpl-story { min-height: 40vh; }
+.tpl-story .prose-block p { margin: 0 0 14px; }
+.tpl-story .prose-block h2 { font-size: clamp(22px, 3vw, 30px); margin: 0 0 14px; }
+.tpl-story .prose-block h3 { font-size: 19px; margin: 18px 0 8px; }
+.tpl-story .prose-block ul, .tpl-story .prose-block ol { margin: 0 0 14px; padding-left: 1.4em; }
+.tpl-story .prose-block ul { list-style: disc; }
+.tpl-story .prose-block ol { list-style: decimal; }
+.tpl-story .prose-block a { color: var(--red); text-decoration: underline; }
+.tpl-story .prose-block img { border-radius: var(--radius); height: auto; }
+.tpl-story .prose-block table { width: 100%; border-collapse: collapse; margin: 0 0 14px; }
+.tpl-story .prose-block th, .tpl-story .prose-block td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+.tpl-story .faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.tpl-story details.faq-item { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+.tpl-story details.faq-item summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.tpl-story details.faq-item summary::-webkit-details-marker { display: none; }
+.tpl-story details.faq-item summary::after { content: "+"; color: var(--red); font-weight: 700; font-size: 20px; line-height: 1; }
+.tpl-story details.faq-item[open] summary::after { content: "–"; }
+.tpl-story details.faq-item h3 { font-size: 16px; margin: 0; }
+.tpl-story .faq-answer { margin-top: 10px; color: var(--muted); }
+.tpl-story .faq-answer p { margin: 0; }

@@ -94,7 +94,7 @@ Object.defineProperty(PDFDocument, "load", {
 });
 
 // Mock Supabase Server Client queries before importing services
-import { supabaseServer } from "../lib/supabase-server";
+import { supabaseServer } from "../src/lib/supabase/admin";
 
 // Mock Supabase Server Client Database Queries
 const mockData: Record<string, any> = {
@@ -211,14 +211,14 @@ Object.defineProperty(supabaseServer, "storage", {
 async function runTests() {
   console.log("🚀 Starting Service Layer Test Suite...\n");
   
-  const { BookingService } = await import("../lib/services/booking.service");
-  const { DocumentService } = await import("../lib/services/document.service");
-  const { PDFService } = await import("../lib/services/pdf.service");
-  const { SignatureService } = await import("../lib/services/signature.service");
-  const { WordPressService } = await import("../lib/services/wordpress.service");
-  const { WordPressLeadService } = await import("../lib/services/wordpressLead.service");
-  const { EmailService } = await import("../lib/services/email.service");
-  const { StorageService } = await import("../lib/services/storage.service");
+  const { BookingService } = await import("../src/modules/crm/services/booking.service");
+  const { DocumentService } = await import("../src/modules/crm/services/document.service");
+  const { PDFService } = await import("../src/modules/crm/services/pdf.service");
+  const { SignatureService } = await import("../src/modules/crm/services/signature.service");
+  const { WordPressService } = await import("../src/modules/crm/services/wordpress.service");
+  const { WordPressLeadService } = await import("../src/modules/crm/services/wordpressLead.service");
+  const { EmailService } = await import("../src/modules/notifications/email.service");
+  const { StorageService } = await import("../src/lib/supabase/storage.service");
 
   // Mock Email Service Resend call
   Object.defineProperty((EmailService as any).resend.emails, "send", {
@@ -267,8 +267,19 @@ async function runTests() {
     });
     assert(newBooking.name === "John Doe", "BookingService.createBooking()");
 
-    const confirmed = await BookingService.confirmBookingPayment("cs_test_session");
-    assert(confirmed === true, "BookingService.confirmBookingPayment()");
+    const finalized = await BookingService.finalizePaidBooking(
+      {
+        id: "cs_test_session",
+        payment_status: "paid",
+        status: "complete",
+        mode: "payment",
+        currency: "aud",
+        amount_total: 11500,
+        metadata: { name: "John Doe", email: "john@example.com", date: "2026-07-10", time: "10:00:00", planId: "11111111-1111-1111-1111-111111111111" },
+      } as unknown as Parameters<typeof BookingService.finalizePaidBooking>[0],
+      { allowCreate: false }
+    );
+    assert(["confirmed", "already_processed"].includes(finalized), "BookingService.finalizePaidBooking()");
 
     const cancelled = await BookingService.cancelBooking("33333333-3333-3333-3333-333333333333");
     assert(cancelled === true, "BookingService.cancelBooking()");

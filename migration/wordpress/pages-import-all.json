@@ -1,0 +1,2050 @@
+{
+  "runId": "wp-pages-all-2026-12-04T21-11-53-224Z",
+  "imported": [
+    "f112f281-cc14-4524-abc7-5d8491a9876a",
+    "2afda252-357c-4d06-9af9-79c40cadc1be",
+    "c83b04aa-38db-4541-a0a4-c43c5a74d75a",
+    "e031ff7e-450b-43d7-9864-f6411ccc65f7",
+    "8007ba9c-4947-42be-8d10-f1a142fd17f4"
+  ],
+  "skipped": [
+    {
+      "wpId": 9585,
+      "slug": "parents-visitor-visa-no-income",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9584,
+      "slug": "visa-for-conference-in-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9583,
+      "slug": "australia-visitor-visa-with-no-travel-history",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9582,
+      "slug": "standard-482-vs-dama-pathway-2",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9581,
+      "slug": "visitor-visa-refused-reapply",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9488,
+      "slug": "mistakes-that-risk-a-482-nomination",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9486,
+      "slug": "visitor-visa-sc-600-vs-subclass-400",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9426,
+      "slug": "registered-nurse-surgical-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9425,
+      "slug": "registered-nurse-perioperative-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9424,
+      "slug": "registered-nurse-paediatrics-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9423,
+      "slug": "registered-nurse-mental-health-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9422,
+      "slug": "registered-nurse-medical-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9421,
+      "slug": "registered-nurse-medical-practice-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9420,
+      "slug": "registered-nurse-disability-and-rehabilitation-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9419,
+      "slug": "registered-nurse-developmental-disability-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9418,
+      "slug": "registered-nurse-critical-care-and-emergency-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9417,
+      "slug": "registered-nurse-community-health-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9381,
+      "slug": "immigration-tools-and-calculators",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9327,
+      "slug": "registered-nurse-child-and-family-health-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9316,
+      "slug": "registered-nurse-aged-care-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9315,
+      "slug": "radiation-oncologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9314,
+      "slug": "pathologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9313,
+      "slug": "nurse-researcher-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9312,
+      "slug": "nurse-practitioner-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9311,
+      "slug": "nurse-educator-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9310,
+      "slug": "midwife-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9309,
+      "slug": "medical-practitioner-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9308,
+      "slug": "diagnostic-and-interventional-radiologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9151,
+      "slug": "vascular-surgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9150,
+      "slug": "urologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9149,
+      "slug": "plastic-and-reconstructive-surgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9148,
+      "slug": "paediatric-surgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9147,
+      "slug": "otorhinolaryngologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9146,
+      "slug": "orthopaedic-surgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9145,
+      "slug": "ophthalmologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9144,
+      "slug": "obstetrician-and-gynaecologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9143,
+      "slug": "emergency-medicine-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9142,
+      "slug": "dermatologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9131,
+      "slug": "work-and-holiday-subclass-462-visa-granted-australia-visa-success-story",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9004,
+      "slug": "surgeon-general-skills-assessment-anzsco-253511",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9005,
+      "slug": "thoracic-medicine-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9003,
+      "slug": "specialist-physicians-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9002,
+      "slug": "rheumatologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9001,
+      "slug": "renal-medicine-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 9000,
+      "slug": "psychiatrist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8999,
+      "slug": "paediatrician-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8998,
+      "slug": "neurosurgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8997,
+      "slug": "neurologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8996,
+      "slug": "cardiothoracic-surgeon-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8833,
+      "slug": "general-practitioner-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8832,
+      "slug": "resident-medical-officer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8831,
+      "slug": "medical-oncologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8829,
+      "slug": "gastroenterologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8828,
+      "slug": "endocrinologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8830,
+      "slug": "intensive-care-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8827,
+      "slug": "anaesthetist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8826,
+      "slug": "clinical-haematologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8825,
+      "slug": "specialist-physician-general-medicine-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8824,
+      "slug": "cardiologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8759,
+      "slug": "temporary-work-subclass-400-visa-granted-short-stay-specialist-success-story-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8719,
+      "slug": "what-happens-when-a-sponsored-employee-resigns-visa-solution",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8718,
+      "slug": "482-visa-to-permanent-residency-subclass-186-ens-visa-solution",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8717,
+      "slug": "can-sponsoring-a-skilled-worker-solve-your-hiring-cycle-visa-solution",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8716,
+      "slug": "employer-sponsorship-compliance-recordkeeping-visa-solution",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8597,
+      "slug": "speech-pathologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8596,
+      "slug": "podiatrist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8595,
+      "slug": "physiotherapist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8594,
+      "slug": "occupational-therapist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8593,
+      "slug": "health-diagnostic-and-promotion-professionals-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8592,
+      "slug": "dentist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8591,
+      "slug": "dental-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8590,
+      "slug": "complementary-health-therapists-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8567,
+      "slug": "traditional-chinese-medicine-practitioner-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8437,
+      "slug": "university-lecturer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8436,
+      "slug": "teacher-of-the-sight-impaired-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8435,
+      "slug": "teacher-of-the-hearing-impaired-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8434,
+      "slug": "special-education-teachers-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8433,
+      "slug": "sonographer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8349,
+      "slug": "retail-pharmacist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8348,
+      "slug": "private-tutors-and-teachers-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8347,
+      "slug": "orthotist-or-prosthetist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8346,
+      "slug": "orthoptist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8345,
+      "slug": "optometrist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8344,
+      "slug": "occupational-health-and-safety-adviser-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8343,
+      "slug": "nuclear-medicine-technologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8342,
+      "slug": "music-teacher-private-tuition-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8341,
+      "slug": "medical-radiation-therapist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8340,
+      "slug": "medical-diagnostic-radiographer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8302,
+      "slug": "vocational-education-teacher-polytechnic-teacher-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8301,
+      "slug": "industrial-pharmacist-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8300,
+      "slug": "hospital-pharmacist-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8299,
+      "slug": "education-reviewer-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8298,
+      "slug": "dietitian-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8275,
+      "slug": "special-needs-teacher-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8274,
+      "slug": "secondary-school-teacher-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8273,
+      "slug": "primary-school-teacher-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8264,
+      "slug": "physicist-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8248,
+      "slug": "middle-school-teacher-skill-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8238,
+      "slug": "meteorologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8229,
+      "slug": "metallurgist-skills-assessment-483-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8221,
+      "slug": "early-childhood-pre-primary-school-teacher-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8176,
+      "slug": "conservator-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8135,
+      "slug": "zoologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8126,
+      "slug": "veterinarian-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8120,
+      "slug": "respiratory-scientist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8110,
+      "slug": "marine-biologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8104,
+      "slug": "life-scientists-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8098,
+      "slug": "life-scientist-general-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8089,
+      "slug": "hydrogeologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8083,
+      "slug": "geophysicist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8073,
+      "slug": "entomologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8067,
+      "slug": "botanist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 8061,
+      "slug": "biochemist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7972,
+      "slug": "petroleum-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7973,
+      "slug": "naval-architect-marine-designer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7963,
+      "slug": "mining-engineer-excluding-petroleum-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7954,
+      "slug": "geologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7947,
+      "slug": "food-technologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7941,
+      "slug": "environmental-scientists-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7938,
+      "slug": "environmental-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7932,
+      "slug": "environmental-consultant-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7926,
+      "slug": "engineering-technologist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7917,
+      "slug": "wine-maker-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7911,
+      "slug": "engineering-professionals-nec-skills-assessment-anzsco-233999",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7906,
+      "slug": "chemist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7899,
+      "slug": "biomedical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7893,
+      "slug": "aquaculture-or-fisheries-scientist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7887,
+      "slug": "agronomist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7878,
+      "slug": "agricultural-research-scientist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7872,
+      "slug": "agricultural-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7863,
+      "slug": "agricultural-consultant-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7857,
+      "slug": "aeronautical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7798,
+      "slug": "what-salary-must-you-pay-a-sponsored-employee-in-2026-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7793,
+      "slug": "five-labour-market-testing-lmt-mistakes-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7788,
+      "slug": "sponsor-an-employee-on-a-student-or-graduate-visa-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7783,
+      "slug": "visa-is-expiring-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7778,
+      "slug": "sponsor-an-overseas-worker-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7772,
+      "slug": "subclass-186-direct-entry-pr-sponsorship-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7766,
+      "slug": "vetassess-fee-revision-case-study-migrationrepublic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7761,
+      "slug": "482-visa-vs-186-visa-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7754,
+      "slug": "industrial-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7748,
+      "slug": "electronics-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7738,
+      "slug": "electrical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7692,
+      "slug": "417-visa-6-month-work-limitation-waived-working-holiday-success-story-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7686,
+      "slug": "partner-visa-approved-subclass-820-success-story-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7645,
+      "slug": "jewellery-designer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7633,
+      "slug": "materials-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7630,
+      "slug": "mechanical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7615,
+      "slug": "multimedia-designer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7607,
+      "slug": "other-spatial-scientist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7582,
+      "slug": "production-or-plant-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7573,
+      "slug": "quantity-surveyor-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7567,
+      "slug": "structural-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7559,
+      "slug": "transport-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7552,
+      "slug": "urban-and-regional-planner-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7543,
+      "slug": "web-designer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7535,
+      "slug": "technical-sales-representatives-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7526,
+      "slug": "surveyor-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7517,
+      "slug": "ships-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7511,
+      "slug": "sales-representative-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7504,
+      "slug": "interior-designer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7498,
+      "slug": "illustrator-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7492,
+      "slug": "geotechnical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7486,
+      "slug": "civil-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7477,
+      "slug": "chemical-engineer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7470,
+      "slug": "cartographer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7449,
+      "slug": "migration-agent-adelaide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7443,
+      "slug": "migration-agent-brisbane",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7426,
+      "slug": "migration-agent-canberra",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7420,
+      "slug": "migration-agent-gold-coast",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7414,
+      "slug": "migration-agent-melbourne-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7380,
+      "slug": "migration-agent-perth-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7374,
+      "slug": "migration-agent-sydney-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7323,
+      "slug": "employer-sponsored-visas-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7305,
+      "slug": "landscape-architect-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7290,
+      "slug": "helicopter-pilot-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7278,
+      "slug": "flying-instructor-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7272,
+      "slug": "architect-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7263,
+      "slug": "air-transport-professionals-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7253,
+      "slug": "aeroplane-pilot-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7208,
+      "slug": "valuer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7202,
+      "slug": "supply-chain-analyst-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7195,
+      "slug": "statistician-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7189,
+      "slug": "sales-representative-industrial-products-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7180,
+      "slug": "public-relations-professional-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7174,
+      "slug": "patents-examiner-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7166,
+      "slug": "organisation-and-methods-analyst-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7118,
+      "slug": "workplace-relations-adviser-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7112,
+      "slug": "taxation-accountant-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7100,
+      "slug": "recruitment-consultant-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7093,
+      "slug": "mathematician-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7087,
+      "slug": "marketing-specialist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7072,
+      "slug": "management-consultant-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7067,
+      "slug": "land-economist-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7055,
+      "slug": "internal-auditor-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7039,
+      "slug": "insurance-broker-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7025,
+      "slug": "information-organisation-professionals-nec-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7018,
+      "slug": "ict-sales-representative-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 7012,
+      "slug": "ict-business-development-manager-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6994,
+      "slug": "ict-account-manager-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6979,
+      "slug": "human-resource-adviser-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6973,
+      "slug": "goat-farmer-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6964,
+      "slug": "financial-investment-adviser-skills-assessment-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6958,
+      "slug": "finance-broker-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6952,
+      "slug": "external-auditor-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6945,
+      "slug": "data-scientist-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6900,
+      "slug": "data-analyst-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6889,
+      "slug": "dairy-cattle-farmer-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6880,
+      "slug": "content-creator-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6869,
+      "slug": "company-secretary-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6863,
+      "slug": "aquaculture-farmer-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6841,
+      "slug": "apiarist-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6834,
+      "slug": "advertising-specialist-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6825,
+      "slug": "actuary-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6685,
+      "slug": "software-developer-visa-sponsorship-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6657,
+      "slug": "engineering-visa-sponsorship-case-study-migration-republic",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6644,
+      "slug": "standard-business-sponsorship-approved-valid-until-2031",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6628,
+      "slug": "stage-manager-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6621,
+      "slug": "technical-director-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6615,
+      "slug": "technical-writer-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6609,
+      "slug": "television-journalist-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6600,
+      "slug": "video-producer-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6583,
+      "slug": "radio-journalist-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6576,
+      "slug": "print-journalist-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6570,
+      "slug": "management-accountant-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6564,
+      "slug": "journalists-and-other-writers-nec-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6558,
+      "slug": "accountant-general-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6539,
+      "slug": "travel-agency-manager-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6532,
+      "slug": "theatre-manager-cinema-or-theatre-manager-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6509,
+      "slug": "retail-manager-general-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6508,
+      "slug": "program-director-television-or-radio-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6507,
+      "slug": "music-director-skills-assessment-australia-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6491,
+      "slug": "hospitality-retail-and-service-managers-nec-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6483,
+      "slug": "fleet-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6477,
+      "slug": "equipment-hire-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6468,
+      "slug": "cattery-operator-boarding-kennel-or-cattery-operator-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6462,
+      "slug": "artistic-director-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6453,
+      "slug": "regulatory-affairs-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6444,
+      "slug": "supply-and-distribution-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6437,
+      "slug": "school-principal-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6428,
+      "slug": "quality-assurance-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6420,
+      "slug": "production-manager-manufacturing-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6392,
+      "slug": "procurement-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6378,
+      "slug": "primary-health-organisation-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6363,
+      "slug": "nursing-clinical-director-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6357,
+      "slug": "licensed-club-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6351,
+      "slug": "laboratory-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6308,
+      "slug": "ict-project-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6302,
+      "slug": "ict-managers-nec-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6292,
+      "slug": "hotel-or-motel-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6283,
+      "slug": "environmental-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6228,
+      "slug": "arts-administrator-or-manager-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6218,
+      "slug": "accommodation-and-hospitality-managers-nec-skills-assessment-australia-482-186",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6119,
+      "slug": "sales-and-marketing-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6109,
+      "slug": "research-and-development-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6100,
+      "slug": "production-manager-forestry-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6085,
+      "slug": "poultry-farmer-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6076,
+      "slug": "policy-and-planning-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6064,
+      "slug": "medical-superintendent-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6055,
+      "slug": "human-resource-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6049,
+      "slug": "flower-grower-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6033,
+      "slug": "finance-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6024,
+      "slug": "faculty-head-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6012,
+      "slug": "engineering-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 6006,
+      "slug": "education-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5996,
+      "slug": "corporate-services-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5978,
+      "slug": "chief-information-officer-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5957,
+      "slug": "advertising-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5878,
+      "slug": "homepage",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5848,
+      "slug": "corporate-general-manager-skills-assessment-australia-anzsco-111211-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5840,
+      "slug": "chief-executive-or-managing-director-482-186-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5652,
+      "slug": "automotive-electrician-skills-assessment-australia-anzsco-321111-tra-guide-updated-june-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5644,
+      "slug": "carpenter-skills-assessment-australia-anzsco-331212-tra-guide-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5550,
+      "slug": "carpenter-and-joiner-skills-assessment-australia-anzsco-331211-tra",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5539,
+      "slug": "stonemason-skills-assessment-australia-anzsco-331112-tra",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5524,
+      "slug": "bricklayer-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5508,
+      "slug": "architectural-draftsperson-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5497,
+      "slug": "automotive-electrician-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5457,
+      "slug": "pastrycook-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5445,
+      "slug": "baker-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5440,
+      "slug": "cook-skills-assessment-australia-anzsco-351411-tra-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5399,
+      "slug": "chef-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5385,
+      "slug": "fleet-manager-anzsco-149411-australia-skilled-migration-guide-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5373,
+      "slug": "vehicle-painter-anzsco-324311-australia-skilled-migration-guide-2026",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5269,
+      "slug": "ismails-story-student-visa-subclass-500",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5250,
+      "slug": "muhammads-story-temporary-graduate-visa-subclass-485",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5239,
+      "slug": "alis-story-student-visa-subclass-500",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5234,
+      "slug": "akhtars-story-visitor-visa-subclass-600",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5223,
+      "slug": "tasneems-story-visitor-visa-subclass-600",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5206,
+      "slug": "iqbals-story-visitor-visa-subclass-600",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5191,
+      "slug": "https-migrationrepublic-com-au-ahmeds-story-subclass-485-temporary-graduate-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5162,
+      "slug": "the-approval-that-kept-his-automotive-business-moving-forward-migration-republic-success-story",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5151,
+      "slug": "standard-business-sponsorship-success-story",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5139,
+      "slug": "vehicle-trimmer-australia-skilled-migration-guide-anzsco-324212",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5124,
+      "slug": "vehicle-body-builder-australia-skilled-migration-guide-anzsco-324211",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5113,
+      "slug": "panelbeater-australia-skilled-migration-guide-anzsco-324111",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5099,
+      "slug": "small-engine-mechanic-australia-skilled-migration-guide-anzsco-321214",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5090,
+      "slug": "motorcycle-mechanic-australia-skilled-migration-guide-anzsco-321213",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5082,
+      "slug": "contract-administrator-skills-assessment-australia-anzsco-511111",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 5073,
+      "slug": "airconditioning-and-refrigeration-mechanic-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4999,
+      "slug": "walters-story-from-14-years-of-uncertainty-to-self-sponsorship-success",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4988,
+      "slug": "electrician-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4977,
+      "slug": "electrician-general-skills-assessment-australia-anzsco-341111",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4972,
+      "slug": "fire-protection-plumber-skills-assessment-australia-anzsco-334117",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4963,
+      "slug": "roof-plumber-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4923,
+      "slug": "gasfitter-skills-assessment-australia-anzsco-334114-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4918,
+      "slug": "drainer-skills-assessment-australia-anzsco-334113-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4912,
+      "slug": "glazier-anzsco-333111",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4907,
+      "slug": "painter-anzsco-332211",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4902,
+      "slug": "floor-finisher-anzsco-332111",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4897,
+      "slug": "joiner-anzsco-331213",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4892,
+      "slug": "airconditioning-mechanical-services",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4825,
+      "slug": "plumber-general-anzsco-334116",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4820,
+      "slug": "wall-and-floor-tiler-anzsco-333411",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4815,
+      "slug": "roof-tiler-anzsco-333311",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4810,
+      "slug": "renderer-solid-plaster-anzsco-333212",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4794,
+      "slug": "plasterer-wall-and-ceiling-anzsco-333211",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4772,
+      "slug": "regional-occupation-list-rol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4770,
+      "slug": "short-term-skilled-occupation-list-stsol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4768,
+      "slug": "medium-and-long-term-strategic-skills-list-mltssl",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4766,
+      "slug": "core-skills-occupation-list-csol",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4761,
+      "slug": "visa-solutions",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4732,
+      "slug": "walter-success-story",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4722,
+      "slug": "rubys-482-visa-refusal-story",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4712,
+      "slug": "project-builder-skills-assessment-australia-anzsco-133112-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4693,
+      "slug": "civil-engineering-technician-migration-australia-anzsco-312212-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4688,
+      "slug": "civil-engineering-draftsperson-skills-assessment-australia-anzsco-312211-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4683,
+      "slug": "construction-estimator-australia-pr-guide-anzsco-312114-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4678,
+      "slug": "building-inspector-skills-assessment-australia-anzsco-312113-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4581,
+      "slug": "construction-project-manager-skills-assessment-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4571,
+      "slug": "civil-engineer-australia-pr-and-skills-assessment-guide-anzsco-233211",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4564,
+      "slug": "successstories",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4547,
+      "slug": "structural-engineer-migration-australia-anzsco-233214-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4539,
+      "slug": "quantity-surveyor-skills-assessment-australia-anzsco-233213-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4530,
+      "slug": "geotechnical-engineer-australia-visa-pathway-anzsco-233212-complete-guide",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4492,
+      "slug": "condition-8503",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4478,
+      "slug": "pic-4020-public-interest-criterion-4020-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4473,
+      "slug": "public-interest-criterion-4020-pic-4020-false-information-and-re-entry-bans-in-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4465,
+      "slug": "re-entry-ban-and-exclusion-period",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4460,
+      "slug": "notice-of-intention-to-consider-cancellation",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4452,
+      "slug": "schedule-3-criteria",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4424,
+      "slug": "visa-cancellations-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4419,
+      "slug": "federal-circuit-court",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4414,
+      "slug": "section-48",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4405,
+      "slug": "aat-fees",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4401,
+      "slug": "visa-refusal-appeal-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4395,
+      "slug": "aat-review",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4393,
+      "slug": "appeal-review",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4377,
+      "slug": "subclass-143-visa-contributory-parent-permanent-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4372,
+      "slug": "parent-visa-subclass-103-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4363,
+      "slug": "subclass-864-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4358,
+      "slug": "subclass-884-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4350,
+      "slug": "bridging-visa-a-subclass-010-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4345,
+      "slug": "subclass-173-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4339,
+      "slug": "bridging-visa-b-subclass-020-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4330,
+      "slug": "bridging-visa-c-subclass-030-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4325,
+      "slug": "bridging-visa-d-subclass-040-and-041-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4318,
+      "slug": "subclass-804-visa-aged-parent-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4310,
+      "slug": "bridging-visa-f-subclass-060-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4216,
+      "slug": "visa-subclass-771",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4211,
+      "slug": "visa-subclass-602",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4206,
+      "slug": "visa-subclass-462",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4201,
+      "slug": "visa-subclass-417",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4177,
+      "slug": "subclass-400-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4172,
+      "slug": "subclass-485-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4167,
+      "slug": "subclass-600-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4161,
+      "slug": "subclass-888-visa-2",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4150,
+      "slug": "subclass-407-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4145,
+      "slug": "subclass-408-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4132,
+      "slug": "subclass-651-visa-evisitor-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4123,
+      "slug": "bridging-visa-e-subclass-050-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4118,
+      "slug": "subclass-888-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4099,
+      "slug": "subclass-590-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4095,
+      "slug": "subclass-188-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4086,
+      "slug": "subclass-500-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4074,
+      "slug": "subclass-489-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4019,
+      "slug": "visa-subclass-858-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4011,
+      "slug": "visa-subclass-887-skilled-regional-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 4006,
+      "slug": "visa-subclass-790-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3988,
+      "slug": "visa-subclass-491-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3983,
+      "slug": "visa-subclass-187-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3978,
+      "slug": "visa-subclass-191-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3959,
+      "slug": "visa-subclass-157-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3949,
+      "slug": "visa-subclass-155-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3933,
+      "slug": "visa-subclass-785-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3914,
+      "slug": "visa-subclass-851-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3872,
+      "slug": "visa-subclass-866-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3864,
+      "slug": "subclass-204-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3854,
+      "slug": "subclass-203-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3849,
+      "slug": "visa-subclass-202-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3841,
+      "slug": "visa-subclass-201-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3836,
+      "slug": "visa-subclass-200-refugee-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3823,
+      "slug": "subclass-309-100-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3813,
+      "slug": "subclass-300-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3779,
+      "slug": "subclass-820-801-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3625,
+      "slug": "subclass-870-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3483,
+      "slug": "subclass-190-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3389,
+      "slug": "subclass-189-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 3281,
+      "slug": "book-a-consultation",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2834,
+      "slug": "subclass-186-visa-australia",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2501,
+      "slug": "about",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2473,
+      "slug": "financial-consultancy",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2471,
+      "slug": "visa-assistance",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2469,
+      "slug": "student-visa",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2429,
+      "slug": "terms-conditions",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2427,
+      "slug": "privacy-policy",
+      "reason": "already imported"
+    },
+    {
+      "wpId": 2319,
+      "slug": "contact",
+      "reason": "already imported"
+    }
+  ],
+  "failed": [],
+  "media": 22,
+  "notImported": []
+}

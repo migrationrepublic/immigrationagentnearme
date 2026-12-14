@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-07T11:09:35.478Z",
+  "checked": 122,
+  "fieldsThatDiffer": {
+    "focus keywords": [
+      {
+        "path": "/aged-parent-visa-processing-time/",
+        "live": "Aged Parent Visa | 804 visa | Aged Parent Visa Processing Time | 804 | 103 | 864",
+        "cms": "Aged Parent Visa | 804 visa | Aged Parent Visa Processing Time | 804 | 103"
+      },
+      {
+        "path": "/easiest-way-to-get-pr-in-australia/",
+        "live": "PR in Australia | 485 visa | Easiest Way to Get PR in Australia for Students | 482 visa | PR in Australia for international students | subclass 485",
+        "cms": "PR in Australia | 485 visa | Easiest Way to Get PR in Australia for Students | 482 visa | PR in Australia for international students"
+      },
+      {
+        "path": "/best-australia-pr-immigration-consultant/",
+        "live": "immigration Consultant | Best Australia PR immigration Consultant | 482 visa | migrationrepublic | pr immigration Consultant | australia",
+        "cms": "immigration Consultant | Best Australia PR immigration Consultant | 482 visa | migrationrepublic | pr immigration Consultant"
+      },
+      {
+        "path": "/482-work-visa-eligibility-worker-guide/",
+        "live": "482 Work Visa | 482 visa | subclass 482 visa | work visa | 482 visa australia | migration republic",
+        "cms": "482 Work Visa | 482 visa | subclass 482 visa | work visa | 482 visa australia"
+      },
+      {
+        "path": "/sponsoring-dairy-and-meat-industry-worker/",
+        "live": "Sponsoring Dairy and Meat Industry Worker | 494 visa | 491 visa | australia | migration republic | subclass 482 visa",
+        "cms": "Sponsoring Dairy and Meat Industry Worker | 494 visa | 491 visa | australia | migration republic"
+      },
+      {
+        "path": "/australia-student-visa-extension-2026/",
+        "live": "Australia student visa extension | extend student visa Australia | student visa extension requirements | subclass 500 visa extension | Australia student visa renewal 2026 | bridging visa Australia | australia",
+        "cms": "Australia student visa extension | extend student visa Australia | student visa extension requirements | subclass 500 visa extension | Australia student visa renewal 2026"
+      },
+      {
+        "path": "/australia-working-holiday-visa-2026/",
+        "live": "Australia Working Holiday Visa | Working Holiday Visa Australia | subclass 417 | subclass 462 | Australia WHV 2026 | Australia WHV requirements",
+        "cms": "Australia Working Holiday Visa | Working Holiday Visa Australia | subclass 417 | subclass 462 | Australia WHV 2026"
+      }
+    ]
+  },
+  "otherProblems": [],
+  "intendedDifferences": {
+    "og:image path": 122,
+    "author": 122,
+    "403 URL": 1
+  }
+}

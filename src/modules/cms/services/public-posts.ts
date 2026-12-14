@@ -71,9 +71,12 @@ async function loadPublicPost(path: string): Promise<PublicPost | null> {
 /**
  * The published post at a public path (/{slug}/), or null. Cached; every save,
  * publish or removal in SEO Admin refreshes it (CONTENT_TAG + the path).
+ * SITE_URL is part of the key: the cached page holds absolute URLs (canonical,
+ * og:url, schema, localized links), and Vercel's data cache outlives deployments,
+ * so a domain change must never serve a page rendered for the old domain.
  */
 export function getPublicPost(path: string): Promise<PublicPost | null> {
-  return unstable_cache(() => loadPublicPost(path), ["cms-public-post", path], { tags: [CONTENT_TAG], revalidate: 3600 })();
+  return unstable_cache(() => loadPublicPost(path), ["cms-public-post", SITE_URL, path], { tags: [CONTENT_TAG], revalidate: 3600 })();
 }
 
 /** Published blog posts, newest first, for the /blog/ list. Cached like the posts. */

@@ -7,7 +7,7 @@ import { designFor } from "../core/templates";
 import { imageSources } from "../core/template-optimize";
 import { escapeJsonLd } from "../core/text";
 import type { Block } from "../core/types";
-import { db } from "./db";
+import { db, toSeoError } from "./db";
 import { CONTENT_TAG } from "./effects";
 import { mediaRenderInfo } from "./media";
 import { POST_SELECT, type PostRow } from "./post-data";
@@ -48,9 +48,16 @@ export async function postRenderData(row: PostRow, settings: GeneralSettings): P
 
 async function loadPublicPost(path: string): Promise<PublicPost | null> {
   if (!isCmsPublicPath(path)) return null;
+  // A database failure must NOT look like "page not found": a 404 tells Google to drop the URL.
+  // Throwing gives a 5xx (Google retries later) and nothing is cached.
+  const find = async (q: PromiseLike<{ data: unknown; error: { code?: string; message?: string } | null }>) => {
+    const { data, error } = await q;
+    if (error) throw toSeoError(error, "load this page");
+    return data;
+  };
   const published = () => db().from("seo_posts").select(POST_SELECT).eq("status", "published");
-  let { data } = await published().eq("legacy_path", path).maybeSingle();
-  if (!data) ({ data } = await published().is("legacy_path", null).eq("slug", path.slice(1, -1)).maybeSingle());
+  let data = await find(published().eq("legacy_path", path).maybeSingle());
+  if (!data) data = await find(published().is("legacy_path", null).eq("slug", path.slice(1, -1)).maybeSingle());
   // WordPress collapses repeated hyphens when it looks a slug up (sanitize_title), so a link such
   // as /a--b/ serves /a-b/ with 200 and the page's own canonical. Same here (92 pages link to one).
   if (!data && path.includes("--")) return loadPublicPost(path.replace(/-{2,}/g, "-"));
@@ -73,15 +80,16 @@ export function getPublicPost(path: string): Promise<PublicPost | null> {
 export function getPublicBlogPosts(): Promise<BlogListItem[]> {
   return unstable_cache(
     async () => {
-      const rows = ((
-        await db()
-          .from("seo_posts")
-          .select("title, slug, legacy_path, excerpt, published_at, featured_alt_override, featured:seo_media!seo_posts_featured_media_id_fkey(url,alt,width,height)")
-          .eq("status", "published")
-          .eq("post_type", "post")
-          .order("published_at", { ascending: false })
-          .limit(1000)
-      ).data ?? []) as unknown as { title: string; slug: string; legacy_path: string | null; excerpt: string; published_at: string | null; featured_alt_override: string | null; featured: { url: string; alt: string; width: number | null; height: number | null } | null }[];
+      const res = await db()
+        .from("seo_posts")
+        .select("title, slug, legacy_path, excerpt, published_at, featured_alt_override, featured:seo_media!seo_posts_featured_media_id_fkey(url,alt,width,height)")
+        .eq("status", "published")
+        .eq("post_type", "post")
+        .order("published_at", { ascending: false })
+        .limit(1000);
+      // A database failure must not publish (and cache) an empty blog list.
+      if (res.error) throw toSeoError(res.error, "load the blog posts");
+      const rows = (res.data ?? []) as unknown as { title: string; slug: string; legacy_path: string | null; excerpt: string; published_at: string | null; featured_alt_override: string | null; featured: { url: string; alt: string; width: number | null; height: number | null } | null }[];
       return rows.map((r) => ({
         title: r.title,
         path: r.legacy_path || `/${r.slug}/`,

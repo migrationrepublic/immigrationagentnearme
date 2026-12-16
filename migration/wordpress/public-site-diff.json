@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-14T04:45:23.779Z",
-  "base": "http://localhost:3100",
+  "checkedAt": "2026-12-14T05:36:01.968Z",
+  "base": "https://immigrationagent-git-1673b2-migrationrepublicaus-6430s-projects.vercel.app",
   "ok": 532,
   "skipped": [
     "/book-a-consultation/",

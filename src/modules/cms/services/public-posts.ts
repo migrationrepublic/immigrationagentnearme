@@ -14,9 +14,9 @@ import { POST_SELECT, type PostRow } from "./post-data";
 import { buildPostHead } from "./seo-head";
 import { getGeneralSettings } from "./settings";
 import type { GeneralSettings } from "../core/settings";
-import type { BlogListItem, PostRenderData, PublicPost } from "../core/public-post";
+import type { BlogListItem, NewsItem, PostRenderData, PublicPost } from "../core/public-post";
 
-export type { BlogListItem, PostRenderData, PublicPost };
+export type { BlogListItem, NewsItem, PostRenderData, PublicPost };
 
 export async function postRenderData(row: PostRow, settings: GeneralSettings): Promise<PostRenderData> {
   const h1 = (row.seo?.custom_h1 as string | undefined)?.trim() || row.title;
@@ -77,6 +77,34 @@ async function loadPublicPost(path: string): Promise<PublicPost | null> {
  */
 export function getPublicPost(path: string): Promise<PublicPost | null> {
   return unstable_cache(() => loadPublicPost(path), ["cms-public-post", SITE_URL, path], { tags: [CONTENT_TAG], revalidate: 3600 })();
+}
+
+
+/** The newest published blog posts with their category names (homepage "Latest Migration News"). */
+export function getLatestNews(limit = 10): Promise<NewsItem[]> {
+  return unstable_cache(
+    async () => {
+      const res = await db()
+        .from("seo_posts")
+        .select("title, slug, legacy_path, excerpt, published_at, featured_alt_override, featured:seo_media!seo_posts_featured_media_id_fkey(url,alt,width,height), categories:seo_post_categories(category:seo_categories(name))")
+        .eq("status", "published")
+        .eq("post_type", "post")
+        .order("published_at", { ascending: false })
+        .limit(limit);
+      if (res.error) throw toSeoError(res.error, "load the latest posts");
+      const rows = (res.data ?? []) as unknown as { title: string; slug: string; legacy_path: string | null; excerpt: string; published_at: string | null; featured_alt_override: string | null; featured: { url: string; alt: string; width: number | null; height: number | null } | null; categories: { category: { name: string } | null }[] | null }[];
+      return rows.map((r) => ({
+        title: r.title,
+        path: r.legacy_path || `/${r.slug}/`,
+        excerpt: r.excerpt ?? "",
+        publishedAt: r.published_at,
+        featured: r.featured ? { ...r.featured, alt: r.featured_alt_override ?? r.featured.alt ?? "" } : null,
+        categories: (r.categories ?? []).map((c) => c.category?.name).filter((n): n is string => !!n),
+      }));
+    },
+    ["cms-latest-news", String(limit)],
+    { tags: [CONTENT_TAG], revalidate: 3600 }
+  )();
 }
 
 /** Published blog posts, newest first, for the /blog/ list. Cached like the posts. */

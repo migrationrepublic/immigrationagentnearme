@@ -11,7 +11,15 @@
  */
 import { readFileSync, writeFileSync } from "node:fs";
 
+for (const line of readFileSync(".env.local", "utf8").split(/\r?\n/)) {
+  const m = /^([A-Z0-9_]+)=(.*)$/.exec(line);
+  if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, "");
+}
 const BASE = (process.argv.find((a) => a.startsWith("--base="))?.split("=")[1] ?? "http://localhost:3100").replace(/\/+$/, "");
+// Vercel preview deployments sit behind Vercel's login: the project's automation bypass secret
+// (VERCEL_AUTOMATION_BYPASS_SECRET in .env.local) is sent as a header to anything but localhost.
+const HEADERS: Record<string, string> =
+  process.env.VERCEL_AUTOMATION_BYPASS_SECRET && !/\/\/(localhost|127\.0\.0\.1)\b/.test(BASE) ? { "x-vercel-protection-bypass": process.env.VERCEL_AUTOMATION_BYPASS_SECRET } : {};
 const WP = /^https?:\/\/(www\.)?migrationrepublic\.com\.au/i;
 
 const paths = new Set<string>();
@@ -29,7 +37,7 @@ async function pool<T>(items: T[], n: number, fn: (x: T) => Promise<void>) {
 }
 
 await pool([...paths], 6, async (path) => {
-  const res = await fetch(BASE + path, { redirect: "follow" }).catch((e) => ({ ok: false, status: String(e) }) as unknown as Response);
+  const res = await fetch(BASE + path, { headers: HEADERS, redirect: "follow" }).catch((e) => ({ ok: false, status: String(e) }) as unknown as Response);
   if (!res.ok) return void pageErrors.push(`${path}: ${res.status}`);
   const html = await res.text();
   for (const m of html.matchAll(/<a\b[^>]*\shref\s*=\s*["']([^"'#]+)[^"']*["']/gi)) {
@@ -56,13 +64,13 @@ await pool([...paths], 6, async (path) => {
 const broken: string[] = [];
 const redirects: string[] = [];
 await pool([...linksOn.keys()], 8, async (link) => {
-  const res = await fetch(BASE + link, { redirect: "manual" }).catch(() => null);
+  const res = await fetch(BASE + link, { headers: HEADERS, redirect: "manual" }).catch(() => null);
   const on = [...linksOn.get(link)!];
   const where = `${on.length} page(s), e.g. ${on[0]}`;
   if (!res) return void broken.push(`${link}  (no answer)  on ${where}`);
   if (res.status >= 300 && res.status < 400) {
     const to = res.headers.get("location") ?? "";
-    const final = await fetch(new URL(to, BASE + link), { redirect: "follow" }).catch(() => null);
+    const final = await fetch(new URL(to, BASE + link), { headers: HEADERS, redirect: "follow" }).catch(() => null);
     if (!final || !final.ok) broken.push(`${link} → ${to} → ${final?.status ?? "no answer"}  on ${where}`);
     else redirects.push(`${link} → ${new URL(to, BASE).pathname} (${res.status})  on ${where}`);
   } else if (!res.ok) broken.push(`${link}  ${res.status}  on ${where}`);

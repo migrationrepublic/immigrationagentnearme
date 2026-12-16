@@ -19,6 +19,10 @@ for (const line of readFileSync(".env.local", "utf8").split(/\r?\n/)) {
   if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, "");
 }
 const BASE =(process.argv.find((a) => a.startsWith("--base="))?.split("=")[1] ?? "http://localhost:3100").replace(/\/+$/, "");
+// Vercel preview deployments sit behind Vercel's login: the project's automation bypass secret
+// (VERCEL_AUTOMATION_BYPASS_SECRET in .env.local) is sent as a header to anything but localhost.
+const HEADERS: Record<string, string> =
+  process.env.VERCEL_AUTOMATION_BYPASS_SECRET && !/\/\/(localhost|127\.0\.0\.1)\b/.test(BASE) ? { "x-vercel-protection-bypass": process.env.VERCEL_AUTOMATION_BYPASS_SECRET } : {};
 const { parseLiveHead, liveKeywords } = await import("../../src/modules/cms/services/wp-import");
 const { decodeEntities } = await import("../../src/modules/cms/core/text");
 const { HARDCODED_PAGE_PATHS, publicRedirect } = await import("../../src/modules/cms/core/public-paths");
@@ -70,7 +74,7 @@ async function check(b: Item) {
     skipped.push(b.path);
     return;
   }
-  const res = await fetch(BASE + b.path, { redirect: "manual" });
+  const res = await fetch(BASE + b.path, { headers: HEADERS, redirect: "manual" });
   if (res.status !== 200) return add("status", `${b.path}: ${res.status} ${res.headers.get("location") ?? ""}`);
   const html = await res.text();
   const served = parseLiveHead(html) as Head;
@@ -85,7 +89,7 @@ async function check(b: Item) {
     add("H1", `${b.path}: live "${liveH1}" site "${h1Of(html)}"`);
     bad = true;
   }
-  const bare = await fetch(BASE + b.path.replace(/\/$/, ""), { redirect: "manual" });
+  const bare = await fetch(BASE + b.path.replace(/\/$/, ""), { headers: HEADERS, redirect: "manual" });
   // App routes (e.g. /blog) keep both forms; their canonical names the slash form.
   if (publicRedirect(b.path.replace(/\/$/, "")) && (bare.status !== 308 || pathOf(bare.headers.get("location") ?? "") !== b.path)) {
     add("slashless redirect", `${b.path}: ${bare.status} → ${bare.headers.get("location")}`);

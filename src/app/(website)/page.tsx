@@ -7,6 +7,10 @@ import FAQ from "@/components/website/FAQ";
 import Footer from "@/components/website/Footer";
 import Services from "@/components/website/Services";
 import VisaServicesGrid from "@/components/website/VisaServicesGrid";
+import SuccessStories from "@/components/website/home/SuccessStories";
+import LatestNews from "@/components/website/home/LatestNews";
+import AiBanner from "@/components/website/home/AiBanner";
+import { getLatestNews } from "@/modules/cms/services/public-posts";
 import {
   generateLocalBusinessSchema,
   generateFAQSchema,
@@ -85,10 +89,12 @@ const TESTIMONIALS = [
   },
 ];
 
-export default function Home() {
+export default async function Home() {
   const content = getParsedContent("home");
 
   if (!content) return null;
+  // The homepage must not fail because the blog list could not load: the news section is left out.
+  const news = await getLatestNews(10).catch(() => []);
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-black font-sans">
@@ -260,46 +266,15 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Success Stories (as on the WordPress homepage) */}
+        <SuccessStories />
+
         {/* FAQ */}
         {content.faq && <FAQ faqString={content.faq} />}
 
-        {/* Consultation Callout (Inspired by Instagram CTA Footer) */}
-        <section className="py-16 md:py-20 bg-white border-t border-[#012269]/15">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-            <div className="relative card-glass border rounded-md pt-10 pb-9 px-6 sm:px-12 text-center space-y-5">
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                <span className="brand-tab-pill whitespace-nowrap">
-                  Speak With A Registered Agent
-                </span>
-              </div>
-
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#012269] tracking-[-0.025em]">
-                GET THE PAPERWORK <span className="text-[#E40229]">ALIGNED</span> BEFORE YOU LODGE
-              </h2>
-
-              <div className="flex items-center justify-center" aria-hidden="true">
-                <span className="w-10 h-1 bg-[#E40229]" />
-                <span className="w-10 h-1 bg-[#012269]" />
-                <span className="w-10 h-1 bg-[#E40229]" />
-              </div>
-
-              <div className="pt-2 flex flex-col sm:flex-row justify-center gap-3.5">
-                <Link
-                  href="/book-consultation"
-                  className="btn-red-glass inline-flex items-center justify-center gap-2 px-8 py-4 text-sm sm:text-base"
-                >
-                  Book Consultation <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="btn-outline-glass inline-flex items-center justify-center px-8 py-4 text-sm sm:text-base"
-                >
-                  Contact Us Today
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* Latest Migration News + AI banner (as on the WordPress homepage) */}
+        <LatestNews posts={news} />
+        <AiBanner />
       </main>
       <Footer />
     </div>

@@ -35,3 +35,8 @@ export interface BlogListItem {
   publishedAt: string | null;
   featured: { url: string; alt: string; width: number | null; height: number | null } | null;
 }
+
+/** A blog post card on the homepage "Latest Migration News" (with its category names). */
+export interface NewsItem extends BlogListItem {
+  categories: string[];
+}

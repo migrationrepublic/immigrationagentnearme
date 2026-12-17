@@ -1,6 +1,7 @@
 import Navbar from "@/components/website/Navbar";
 import Footer from "@/components/website/Footer";
 import { DesignedPost } from "@/components/website/cms-templates/DesignedPost";
+import ContentLinkNavigation from "@/components/website/cms-templates/ContentLinkNavigation";
 import type { PostRenderData, PublicPost } from "@/modules/cms/core/public-post";
 import "./blog-article.css";
 
@@ -8,8 +9,8 @@ import "./blog-article.css";
  * A published CMS post on the public site, inside the site's own header and
  * footer. Template types (visa subclass, occupation, appeal, visa solution,
  * success story — the imported WordPress pages) render in their design or
- * verbatim ("exact" mode); blog posts render as a plain article (blog-article.css). Server component,
- * no client JavaScript of its own.
+ * verbatim ("exact" mode); blog posts render as a plain article (blog-article.css). Server component;
+ * its only client JavaScript opens the content's internal links without a page reload.
  */
 
 const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "Australia/Sydney" });
@@ -55,6 +56,7 @@ export function CmsPublicPost({ post }: { post: PublicPost }) {
       <main className="flex-grow">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: post.jsonLd }} />
         <CmsPostBody post={post} />
+        <ContentLinkNavigation />
       </main>
       <Footer />
     </div>
